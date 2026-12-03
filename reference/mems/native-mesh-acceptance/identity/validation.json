@@ -1,0 +1,42 @@
+{
+  "coarse_csv": "output\/mems-sensor-validation-20261126\/field-r15-v2\/field.csv",
+  "coarse_points": 31,
+  "fine_csv": "output\/mems-sensor-validation-20261126\/field-r15-v2\/field.csv",
+  "fine_points": 31,
+  "metric": "For each observable: max_f |coarse(f)-fine(f)| divided by max_f |fine(f)| on the same grid.",
+  "observables": {
+    "tx_pressure_Pa_per_V": {
+      "frequency_of_fine_peak_hz": 46400,
+      "frequency_of_max_difference_hz": 40000,
+      "max_abs_complex_difference": 0,
+      "max_difference_over_fine_peak": 0,
+      "passed": true,
+      "peak_fine_magnitude": 3.1942070540700613,
+      "status": "passed"
+    },
+    "voc_V_per_Pa": {
+      "frequency_of_fine_peak_hz": 46800,
+      "frequency_of_max_difference_hz": 40000,
+      "max_abs_complex_difference": 0,
+      "max_difference_over_fine_peak": 0,
+      "passed": true,
+      "peak_fine_magnitude": 0.028090062282818812,
+      "status": "passed"
+    },
+    "z_ohm": {
+      "frequency_of_fine_peak_hz": 46800,
+      "frequency_of_max_difference_hz": 40000,
+      "max_abs_complex_difference": 0,
+      "max_difference_over_fine_peak": 0,
+      "passed": true,
+      "peak_fine_magnitude": 41965.881546588091,
+      "status": "passed"
+    }
+  },
+  "passed": true,
+  "relative_limit": 0.050000000000000003,
+  "schema": "multipeec-mems-mesh-check-v1",
+  "simulation": "examples\/case-library\/mems-pmut-sensor\/simulation.json",
+  "status": "passed"
+}
+

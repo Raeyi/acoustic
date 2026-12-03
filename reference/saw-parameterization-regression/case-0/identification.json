@@ -1,0 +1,5 @@
+{
+  "training_points":19, "outer_holdouts":6, "inner_validation_points":3,
+  "joint_modes":5, "matched_impedance_ohm_normalized":1, "delay_s":9.90624973757399311e-08, "attenuation_np_m":1.79460046168506807e+02, "length_m":4.45781249999999997e-04, "through_amplitude":9.23116416814826479e-01, "source_ohm":3.10000000000000000e+01, "load_ohm":8.20000000000000000e+01,
+  "clamped_cross_C_F":-2.99999999999999984e-14, "clamped_cross_G_S_at_carrier":0.00000000000000000e+00, "carrier_hz":3.20000000000000000e+07, "individual_transducer_gains_identifiable":false, "global_passivity_guaranteed":false, "zero_delay_ablation_refit":false
+}

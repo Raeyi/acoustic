@@ -1,0 +1,145 @@
+{
+  "run_entry": "acoustic-run.exe all --case original-case --mesh original-host-mesh --run new-output",
+  "application_sha256": "750F9B5445EBA77B2AF327FDD47E9AF0A8CB77139A3EF3295B5815BCDB90BF40",
+  "field_sha256": "7292EC5435B7116332ACEE5E1447F199E9CD7ABC9451C2B5F290D4E87BDF5F80",
+  "positive": [
+    {
+      "case": "mems-pmut-sensor",
+      "run": "host-pmut",
+      "mesh_source": "host",
+      "mesh_sha256": "6a7223e3a35bf90b79950325dccd903884a70ab0a52bcdb6f77e4e54a7b96b3b",
+      "matched_frozen_mesh": true,
+      "frequency_points": 31,
+      "all_four_sweeps_extracted": true,
+      "native_cfs_files": 4,
+      "coupled_field_pass": true,
+      "spice_decks": [
+        "device.sp",
+        "impedance.sp",
+        "receive_loaded.sp",
+        "receive_open.sp",
+        "receive_short.sp"
+      ],
+      "stage_tools": [
+        "mems-circuit.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "mems-circuit.exe"
+      ],
+      "result": "completed",
+      "xml_roles": {
+        "InsulatorLayer": {
+          "actual_input_key": "SiO2",
+          "expected_density": 2200.0,
+          "xml_density": 2200.0
+        },
+        "SupportLayer": {
+          "actual_input_key": "Si",
+          "expected_density": 2329.0,
+          "xml_density": 2329.0
+        },
+        "TopMetal": {
+          "actual_input_key": "Au",
+          "expected_density": 19300.0,
+          "xml_density": 19300.0
+        },
+        "BottomMetal": {
+          "actual_input_key": "Mo",
+          "expected_density": 10200.0,
+          "xml_density": 10200.0
+        },
+        "PiezoLayer": {
+          "actual_input_key": "ScAlN",
+          "expected_density": 3560.0,
+          "xml_density": 3560.0
+        },
+        "FrontFluid": {
+          "expected_density": 1.183,
+          "xml_density": 1.183,
+          "xml_bulk_pa": 141215.00575
+        }
+      }
+    },
+    {
+      "case": "mems-thin-film-pressure",
+      "run": "host-thin-film",
+      "mesh_source": "host",
+      "mesh_sha256": "d7c4a3d27d305e2e313a86a4c849358e1493a185c3572f3d37e6126bb734fb86",
+      "matched_frozen_mesh": true,
+      "frequency_points": 41,
+      "all_four_sweeps_extracted": true,
+      "native_cfs_files": 4,
+      "coupled_field_pass": true,
+      "spice_decks": [
+        "device.sp",
+        "impedance.sp",
+        "receive_loaded.sp",
+        "receive_open.sp",
+        "receive_short.sp"
+      ],
+      "stage_tools": [
+        "mems-circuit.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "mems-circuit.exe"
+      ],
+      "result": "completed",
+      "xml_roles": {
+        "InsulatorLayer": {
+          "actual_input_key": "OxideFilm",
+          "expected_density": 2200.0,
+          "xml_density": 2200.0
+        },
+        "SupportLayer": {
+          "actual_input_key": "BackingSi",
+          "expected_density": 2329.0,
+          "xml_density": 2329.0
+        },
+        "TopMetal": {
+          "actual_input_key": "AlSignal",
+          "expected_density": 2700.0,
+          "xml_density": 2700.0
+        },
+        "BottomMetal": {
+          "actual_input_key": "MoReturn",
+          "expected_density": 10200.0,
+          "xml_density": 10200.0
+        },
+        "PiezoLayer": {
+          "actual_input_key": "AlNfilm",
+          "expected_density": 3260.0,
+          "xml_density": 3260.0
+        },
+        "FrontFluid": {
+          "expected_density": 1.183,
+          "xml_density": 1.183,
+          "xml_bulk_pa": 141215.00575
+        }
+      }
+    }
+  ],
+  "negative": [
+    {
+      "test": "unsupported-rear",
+      "run": "rejected-unsupported-rear",
+      "entry_exit": 1,
+      "field_exit": 1,
+      "native_field_files": 0,
+      "fit_started": false,
+      "message": "Unsupported rear_load"
+    },
+    {
+      "test": "unmapped-region",
+      "run": "rejected-unmapped-region",
+      "entry_exit": 1,
+      "field_exit": 1,
+      "native_field_files": 0,
+      "fit_started": false,
+      "message": "MEMS Gmsh import: unexpected or misdimensioned physical name ScAlN"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "schema": "multipeec-saw-piezo-field-v1",
+  "units": "SI",
+  "aperture_m": 0.0002,
+  "source_ohm": 50.0,
+  "load_ohm": 50.0,
+  "reference_impedance_ohm": 50.0,
+  "sweep": {
+    "start_hz": 60000000,
+    "stop_hz": 140000000,
+    "points": 81
+  },
+  "field": {
+    "strain_model": "planeStrain",
+    "mechanical_boundary": "normal_damping",
+    "port_drive": "balanced_differential",
+    "order": 1
+  },
+  "geometry_provenance": "Byte-identical geometry.geo from the existing two-IDT delay-line case. Coordinates are metres. Physical groups Substrate, TxP, TxN, RxP, RxN, FreeTop, Left, Right and Bottom.",
+  "electrodes": "Port differentials V1=TxP-TxN and V2=RxP-RxN. Active port +0.5/-0.5 V RMS; shorted inactive port 0/0 V. Current conjugate to these voltage patterns is (Iplus-Iminus)/2. Common-mode voltages are fixed to zero. Bare boundaries impose D.normal=0; electric field in an air superstrate is omitted.",
+  "phasor": "exp(+j omega t), terminal current into device. Plane-strain charge per out-of-plane metre multiplied once by aperture_m.",
+  "mechanical_edges": "The entire top is traction-free including the massless finger boundaries. Left, Right and Bottom have local normal dashpots with impedance sqrt(rho*Cnnnn); tangential traction remains zero. This finite boundary is approximate for oblique, shear and surface waves.",
+  "limitations": "No measured substrate tensor/cut, metal thickness and composition, external wiring or package, depth/attenuation profile, air fringing, back-face mounting or validation data for this device. Effective single-mode constants of the prior tutorial are not used as field material parameters.",
+  "integration": {
+    "profile": "dual-idt-wide-v1",
+    "mesh_scale": 0.5,
+    "gap_left_m": 0.000135,
+    "gap_right_m": 0.000305,
+    "surface_points": 171,
+    "carrier_hz": 100000000,
+    "phase_velocity_min_m_s": 3500,
+    "phase_velocity_max_m_s": 12000
+  }
+}

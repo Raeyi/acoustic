@@ -1,0 +1,40 @@
+{
+  "commands": [
+    {
+      "arguments": [
+        "-2",
+        "geometry.geo",
+        "-nopopup",
+        "-noenv",
+        "-order",
+        "1",
+        "-format",
+        "msh2",
+        "-setnumber",
+        "Mesh.Binary",
+        "0",
+        "-nt",
+        "1",
+        "-o",
+        "layout.msh",
+        "-clscale",
+        "0.5"
+      ],
+      "exit_code": 0,
+      "log": "gmsh.log",
+      "peak_rss_bytes_direct_process": 29843456,
+      "tool": "gmsh.exe",
+      "wall_s": 0.56378740000000005
+    }
+  ],
+  "mesh_source": "geometry.geo",
+  "sha256": {
+    "geometry.geo": "43f426a4d10be48f18de20ca9c3599a6ce1db09069e5e461c69273c82b7dbc94",
+    "layout.msh": "3819d841b5b0ba2569f5763b02b013431184d118f87ac3e09fea43e29c84c4f4",
+    "materials.json": "3407c3d83744dea2efec885bf872c63fd9a6fee1f2a0a985883ec6a2b2808e8f",
+    "simulation.json": "45d94b3f583ca04f7ac9d7f3bc7864d62c52f32b0116af1f37c46dff3cc6738e"
+  },
+  "stage": "prepare",
+  "status": "completed"
+}
+

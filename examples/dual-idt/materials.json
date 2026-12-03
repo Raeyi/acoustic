@@ -1,0 +1,33 @@
+{
+  "schema": "multipeec-saw-piezo-field-materials-v1",
+  "units": "SI",
+  "material": "Homogeneous c-axis-normal hexagonal AlN",
+  "parameter_origin": "Design surrogate for the unspecified substrate of the earlier effective-parameter delay line. Exact film, crystal cut and wafer parameters are unavailable. AlN values from Table 2 of Temperature Performance Study of SAW Sensors Based on AlN and AlScN, Micromachines 14 (2023) 1065, https://doi.org/10.3390/mi14051065 . They are the AlN column, not AlScN. No device response entered these inputs.",
+  "coordinate_system": {
+    "mesh_axes": "x propagation, y outward surface normal, z aperture; plane strain in the x-y section",
+    "crystal_basis_in_mesh_frame": {"X": [1,0,0], "Y": [0,0,-1], "Z_c_axis": [0,1,0]},
+    "tensor_frame": "Values in field are already rotated into mesh coordinates. Do not rotate them again.",
+    "voigt": ["xx","yy","zz","yz","xz","xy"],
+    "strain": "engineering shear 2*epsilon_ij; e-form D=e*S+epsilon^S*E and T=c^E*S-transpose(e)*E"
+  },
+  "field": {
+    "density_kg_m3": 3260.0,
+    "c_E_pa": [
+      [410000000000,99000000000,137000000000,0,0,0],
+      [99000000000,389000000000,99000000000,0,0,0],
+      [137000000000,99000000000,410000000000,0,0,0],
+      [0,0,0,125000000000,0,0],
+      [0,0,0,0,136500000000,0],
+      [0,0,0,0,0,125000000000]
+    ],
+    "e_C_m2": [
+      [0,0,0,0,0,-0.48],
+      [-0.58,1.55,-0.58,0,0,0],
+      [0,0,0,-0.48,0,0]
+    ],
+    "epsilon_S_F_m": [[9.0e-11,0,0],[0,1.1e-10,0],[0,0,9.0e-11]],
+    "mechanical_loss_factor": 0.004,
+    "dielectric_loss_tangent": 0.002
+  },
+  "interpretation": "Hexagonal crystal-frame c66=(c11-c12)/2; listed permittivity is interpreted as clamped. The published mechanical/dielectric loss values are used unchanged as band-constant nominal losses. Electrode groups are massless and ideally conducting, with zero ohmic resistance. This homogeneous AlN block does not reproduce the multilayer substrate of the source paper."
+}

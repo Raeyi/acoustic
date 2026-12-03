@@ -1,0 +1,42 @@
+{
+  "coarse_csv": "output\/mems-sensor-validation-20261126\/thin-film\/field-v2\/field.csv",
+  "coarse_points": 41,
+  "fine_csv": "output\/mems-sensor-validation-20261126\/thin-film\/refined\/field\/field.csv",
+  "fine_points": 41,
+  "metric": "For each observable: max_f |coarse(f)-fine(f)| divided by max_f |fine(f)| on the same grid.",
+  "observables": {
+    "tx_pressure_Pa_per_V": {
+      "frequency_of_fine_peak_hz": 61200,
+      "frequency_of_max_difference_hz": 61200,
+      "max_abs_complex_difference": 0.18255007599649126,
+      "max_difference_over_fine_peak": 0.048365667957877091,
+      "passed": true,
+      "peak_fine_magnitude": 3.774373097782477,
+      "status": "passed"
+    },
+    "voc_V_per_Pa": {
+      "frequency_of_fine_peak_hz": 61200,
+      "frequency_of_max_difference_hz": 61200,
+      "max_abs_complex_difference": 0.00072771231809849897,
+      "max_difference_over_fine_peak": 0.053767622381840519,
+      "passed": false,
+      "peak_fine_magnitude": 0.013534396461322356,
+      "status": "exceeded_limit"
+    },
+    "z_ohm": {
+      "frequency_of_fine_peak_hz": 61600,
+      "frequency_of_max_difference_hz": 61200,
+      "max_abs_complex_difference": 1052.6233427605248,
+      "max_difference_over_fine_peak": 0.019645547386830428,
+      "passed": true,
+      "peak_fine_magnitude": 53580.759142713447,
+      "status": "passed"
+    }
+  },
+  "passed": false,
+  "relative_limit": 0.050000000000000003,
+  "schema": "multipeec-mems-mesh-check-v1",
+  "simulation": "examples\/case-library\/mems-thin-film-pressure\/simulation.json",
+  "status": "mesh_gate_failed"
+}
+

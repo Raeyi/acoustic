@@ -1,0 +1,4 @@
+Copyright (c) 2026. All rights reserved.
+
+This source code is not licensed for redistribution or third-party use.
+Replace this notice with an approved project license before external release.

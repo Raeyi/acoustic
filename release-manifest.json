@@ -1,0 +1,2103 @@
+{
+  "release_id": "Acoustic-SDK-win64-20261126-r2",
+  "release_status": "PENDING_AUTHORIZATION",
+  "platform": "Windows x64",
+  "native_language": "C++17",
+  "entry": "bin/acoustic-run.exe",
+  "cases": [
+    "dual-idt",
+    "mems-pmut-sensor",
+    "mems-thin-film-pressure"
+  ],
+  "readme": "README.md",
+  "acceptance": "reference/native-runs.json",
+  "license": "LICENSE",
+  "runtime_lock": "runtime-lock.json",
+  "files": [
+    {
+      "path": "bin/acoustic-run.exe",
+      "bytes": 205312,
+      "sha256": "76c6f1c636860eabefc89f653e4cd91c574c095c9c9e85cb0721a60294414690"
+    },
+    {
+      "path": "bin/mems-circuit.exe",
+      "bytes": 166400,
+      "sha256": "8baaf2afbdad55f777361802f658bb31ab06b153fc724e43a0f61c5a07235bbf"
+    },
+    {
+      "path": "bin/mems-field.exe",
+      "bytes": 267776,
+      "sha256": "7292ec5435b7116332acee5e1447f199e9cd7abc9451c2b5f290d4e87bdf5f80"
+    },
+    {
+      "path": "bin/mems-mesh-check.exe",
+      "bytes": 121344,
+      "sha256": "de8a7b6fcbbfd940c15631d8b78a03b049f3d7700ae6bc9a4f395cfd5780f829"
+    },
+    {
+      "path": "bin/multipeec-saw.exe",
+      "bytes": 174080,
+      "sha256": "445d0f31f78bc42fb4c5121b113718aeb9283a6c07a8fd7d095576c7faaf326c"
+    },
+    {
+      "path": "bin/saw-compare.exe",
+      "bytes": 71168,
+      "sha256": "4e06409e5bfa3653d3f5d59a62ca84722a4c72d0fe9fb1ab6c65fa8db5f5c366"
+    },
+    {
+      "path": "bin/saw-continuum.exe",
+      "bytes": 135680,
+      "sha256": "8a629aecc0feaac3fa075122f2cbc66601aedea6534e059bd802a827532a6488"
+    },
+    {
+      "path": "bin/saw-delay-model.exe",
+      "bytes": 145920,
+      "sha256": "9c1ddae9316a10756612969faeae2bbae7d6b720d62744f5cb7028f1c43d0c88"
+    },
+    {
+      "path": "bin/saw-field.exe",
+      "bytes": 268800,
+      "sha256": "303475a30b9786e71bb641a519bc5db4d862b7b10b0fee354dca756cad1eba07"
+    },
+    {
+      "path": "bin/saw-identify.exe",
+      "bytes": 169472,
+      "sha256": "7b76a7ede656198ab7c20058046b9ee666b9bfe4f36e215830c5cb46b2da4f4c"
+    },
+    {
+      "path": "bin/saw-propagation.exe",
+      "bytes": 99840,
+      "sha256": "2ede07882e75fe0f76d7d819486ceb697f94b2b43857da4879bb153907bd0c75"
+    },
+    {
+      "path": "bin/saw-verify.exe",
+      "bytes": 84480,
+      "sha256": "c4c461a4f1a493bea2443a389f20d769d77c7ff8a99d29d3be71a87eb1ed51e7"
+    },
+    {
+      "path": "docs/BUILD.zh-CN.md",
+      "bytes": 2908,
+      "sha256": "3c4e415d84ea843fdcec85b3d262473dec1beaba3a2111ecc41dad5c0361b184"
+    },
+    {
+      "path": "docs/developer-guide.md",
+      "bytes": 6329,
+      "sha256": "6a18487660c57d9a439e550ff3ceac4c92f21836c20a9e0c5f7b77786c976877"
+    },
+    {
+      "path": "docs/mems-circuit.md",
+      "bytes": 5295,
+      "sha256": "876f9bfb4ff14014539b6a9863db40d1ba22caa6ae761ee34d031c34a99663a5"
+    },
+    {
+      "path": "docs/source-sha256.json",
+      "bytes": 6239,
+      "sha256": "147d507ebef4e688e37a2f76e3635d572a48737e36207c8078779e0eb4d92d2a"
+    },
+    {
+      "path": "docs/static-library-qa.json",
+      "bytes": 1937,
+      "sha256": "61969d23adc65a43056716fcde47f4000e3543df1c800163e980d3a3d88353ce"
+    },
+    {
+      "path": "docs/ui-integration.md",
+      "bytes": 5230,
+      "sha256": "17bda89a6a2aaa739b79be14e0b7abc7443256a859faeb2b28c4a6617fc04130"
+    },
+    {
+      "path": "examples/dual-idt/geometry.geo",
+      "bytes": 1083,
+      "sha256": "43f426a4d10be48f18de20ca9c3599a6ce1db09069e5e461c69273c82b7dbc94"
+    },
+    {
+      "path": "examples/dual-idt/layout.msh",
+      "bytes": 734119,
+      "sha256": "3819d841b5b0ba2569f5763b02b013431184d118f87ac3e09fea43e29c84c4f4"
+    },
+    {
+      "path": "examples/dual-idt/materials.json",
+      "bytes": 1980,
+      "sha256": "3407c3d83744dea2efec885bf872c63fd9a6fee1f2a0a985883ec6a2b2808e8f"
+    },
+    {
+      "path": "examples/dual-idt/MESH-PROVENANCE.txt",
+      "bytes": 621,
+      "sha256": "c9f40c96888edf1b022a868c698c197de16bbddafd330a72daf52e8732ede758"
+    },
+    {
+      "path": "examples/dual-idt/simulation.json",
+      "bytes": 1955,
+      "sha256": "45d94b3f583ca04f7ac9d7f3bc7864d62c52f32b0116af1f37c46dff3cc6738e"
+    },
+    {
+      "path": "examples/mems-pmut-sensor/geometry.geo",
+      "bytes": 2091,
+      "sha256": "5edfcf1735f833b06880157477ac305c4a7991ad428170b2f8f661fb5f1979b6"
+    },
+    {
+      "path": "examples/mems-pmut-sensor/materials.json",
+      "bytes": 3634,
+      "sha256": "0b79caa9d61cbf4056b3ff5eb2de821feeb8e4973b898e78b03915a4e19f1ffe"
+    },
+    {
+      "path": "examples/mems-pmut-sensor/simulation.json",
+      "bytes": 4567,
+      "sha256": "82b704e093293033b43732bf1c35c8ef6d10bec90970e80ca994d8ee445b4555"
+    },
+    {
+      "path": "examples/mems-thin-film-pressure/geometry.geo",
+      "bytes": 2213,
+      "sha256": "f8b48313fc2df1619bead882ee2e36149cec88bce59d8fec057395c061fb99b6"
+    },
+    {
+      "path": "examples/mems-thin-film-pressure/materials.json",
+      "bytes": 3377,
+      "sha256": "f224808d0a9c2be4a0775a0bc41ce5db44bb8e37bc2b4911dabe8dadff668dcc"
+    },
+    {
+      "path": "examples/mems-thin-film-pressure/simulation.json",
+      "bytes": 4168,
+      "sha256": "4113bfe3a838385727c3e73e5c231dd43d54973892ccd2288150a4fceddc5f8c"
+    },
+    {
+      "path": "include/multipeec/mems_circuit.hpp",
+      "bytes": 681,
+      "sha256": "5d1f7307386949a94941810d4c1da3602edbeddba9020969fad20ad2c951a734"
+    },
+    {
+      "path": "include/multipeec/mems_field.hpp",
+      "bytes": 927,
+      "sha256": "08655e1a21a9695a0af294a3a20188d1c9eab33723f520bcfc1c0f01b297c5b7"
+    },
+    {
+      "path": "include/multipeec/saw_field.hpp",
+      "bytes": 1245,
+      "sha256": "d6c5bcf177da9c5a7662da814b039b1a01ce31d01216f34ccecf8b1119972fd7"
+    },
+    {
+      "path": "include/multipeec/saw_identify.hpp",
+      "bytes": 447,
+      "sha256": "c914d18545c3c65fc9ddb55f228b09d4c41062f6672f52a44b1ce2a828b29773"
+    },
+    {
+      "path": "include/multipeec/saw.hpp",
+      "bytes": 1257,
+      "sha256": "08c6e987e0a0971d290486c8c15b1f9e9ff2e6666d4442b49e5132979c290812"
+    },
+    {
+      "path": "lib/multipeec_mems.lib",
+      "bytes": 3006712,
+      "sha256": "dae9d498b58b39c968b2f98b59c871479e1a3355af3ae92836abaf8a66c2cbd6"
+    },
+    {
+      "path": "lib/multipeec_saw.lib",
+      "bytes": 3608694,
+      "sha256": "d7b264c655dc696e9dc8859a2c0e5c226897511c600eca17dc77796611eba3d3"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 192,
+      "sha256": "f5fd339204688a022c0d87d41edfbeb1702b123bf5c1305f1ed78b1feff3c7d0"
+    },
+    {
+      "path": "notices/MultiPEEC-LICENSE.txt",
+      "bytes": 192,
+      "sha256": "f5fd339204688a022c0d87d41edfbeb1702b123bf5c1305f1ed78b1feff3c7d0"
+    },
+    {
+      "path": "notices/ngspice-COPYING.txt",
+      "bytes": 45714,
+      "sha256": "6d939001e899ede403277fb37124c2af6f1cf92926465cd8f4bf59859e06f579"
+    },
+    {
+      "path": "notices/picojson-LICENSE.txt",
+      "bytes": 1441,
+      "sha256": "02f4aea46c66a0c110bb4fd995817db2dc2af0b57c18336b367e6bc9c27eb91f"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4384,
+      "sha256": "294ea01064bbe2b4d08326989d5196a2b77e0ed6ef99a465af0e3fd62588b01b"
+    },
+    {
+      "path": "reference/dual-idt-field-spice.pdf",
+      "bytes": 1649014,
+      "sha256": "c9c747e4781f80e03bcee2df1a38da6cc2843ef7b197265514505972627f8a1d"
+    },
+    {
+      "path": "reference/mems-sensors.pdf",
+      "bytes": 419508,
+      "sha256": "10ceaaaec7874015f56d4c826ea30db5d1b340685fd54c225ea61f4c8099668e"
+    },
+    {
+      "path": "reference/mems/compact-audit/mesh-comparison-r600-r2.csv",
+      "bytes": 4890,
+      "sha256": "b98afcb22930adcceba9c11de4cc0c76f9556d0f0807ec9e720224f927d993ff"
+    },
+    {
+      "path": "reference/mems/compact-audit/mesh-comparison-r600.csv",
+      "bytes": 4914,
+      "sha256": "712047ba319fc4bb93cb09681ed8b4005fbae4c81f1cad7cbdbd770353f87642"
+    },
+    {
+      "path": "reference/mems/compact-audit/mesh-comparison.csv",
+      "bytes": 3737,
+      "sha256": "336cd6e4dc1ade4893fb356e18ac6aa0f07ea72b27f73dee5bac0d46ead6470a"
+    },
+    {
+      "path": "reference/mems/compact-audit/paper-frequency.csv",
+      "bytes": 1438,
+      "sha256": "882edae830ec454958e8a3db23aecc4d0aa58cbfccd14483a702c745f8fb8f34"
+    },
+    {
+      "path": "reference/mems/compact-audit/peak-sweep.csv",
+      "bytes": 14974,
+      "sha256": "d60b2d7c20203fef19fe841c301387e922838cd959d9ef22bd9079081526f9db"
+    },
+    {
+      "path": "reference/mems/compact-audit/summary.json",
+      "bytes": 13963,
+      "sha256": "643f749a263662be904a826425de2a5f014d7fcbc9b9262fcc72f6bd2422141e"
+    },
+    {
+      "path": "reference/mems/host-mesh-acceptance.json",
+      "bytes": 4284,
+      "sha256": "eb8626da9fa8193965e8f0a05ef60cd017864a345fff7ffee94693257cc39a49"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/circuit/device.sp",
+      "bytes": 478,
+      "sha256": "55b34bf765217c8a90c4aa6de96fd25759adcd6f21cb96a654a443b04f3caaa6"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/circuit/impedance.sp",
+      "bytes": 878,
+      "sha256": "b0a0dca7ec04a4557be564c93f961f8c3eb11057c3fc04f3b5699d732faf8c6c"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/circuit/model.json",
+      "bytes": 1237,
+      "sha256": "b96b006d3003976a4ad9396c8a1fe592959ff25e96cc0376dbecf53aa392d5a9"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/circuit/receive_loaded.sp",
+      "bytes": 935,
+      "sha256": "43bf788cfd489f5c3b685f126616a5f2fc120fb9c1726c72af75233001d5ddbe"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/circuit/receive_open.sp",
+      "bytes": 901,
+      "sha256": "d2ce9aa024b0a37667f48ae7bd006a7db795dd3a1cc609a03639fb9a22a45191"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/circuit/receive_short.sp",
+      "bytes": 890,
+      "sha256": "3f2fe6bc66689166acba98b67482d4d04d0d7378bc9628c0014dd6d162835080"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/charge/charge.xml",
+      "bytes": 3852,
+      "sha256": "89a06ec265dab51fade3a8b96b2b67fdbf8aa1cf75b1db877af8e0a081c7df99"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/charge/results_hdf5/charge.cfs",
+      "bytes": 5805723,
+      "sha256": "c2dcb176025a3b49be3031912543bb2e657dec427930c4576f5f9369d811b431"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/execution.json",
+      "bytes": 3695,
+      "sha256": "469534fd1ea58322e40325f86d8c2d5fbdff29085a172a0e631833607a933fa1"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/field.csv",
+      "bytes": 22011,
+      "sha256": "e1a1a7df720d2a98501f6ebd46dabd0f3774ebc3b980a1dd73fd137f0a69c1e1"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/frequency_ledger.csv",
+      "bytes": 2366,
+      "sha256": "26d242fa2cd685d7e1a5f9a8d267d8643d35fbda8752b30262ffa1d0a2fe4f6b"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/materials.xml",
+      "bytes": 2583,
+      "sha256": "036776ab73f18896144ebc3552dbcd69ed69dc63346a4bfc75f13cde1a367da7"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/mechanical.msh",
+      "bytes": 691140,
+      "sha256": "37995729e0d6fbd328d3fd42689b9f85114a69cbf0b140b55cb527440738f34d"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/port_checks.csv",
+      "bytes": 2644,
+      "sha256": "d5836dbaca2b539540ce9b399d84cf56f683e53312b58fa82a898ebafe63df88"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/rx_open/results_hdf5/rx_open.cfs",
+      "bytes": 5804167,
+      "sha256": "318bbd2c10a6e5fca2491add57572c902cafc2d279c3ecdc38b2b69de9b5652d"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/rx_open/rx_open.xml",
+      "bytes": 3919,
+      "sha256": "f8fab093690ddd89c6c622725c49b122a7135aa5fd3df9d962ee41acfcc72184"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/rx_short/results_hdf5/rx_short.cfs",
+      "bytes": 5806355,
+      "sha256": "1942ba4723afa0c94ffe220955e914cc7e191faa623e4fa3502840f0bb78147b"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/rx_short/rx_short.xml",
+      "bytes": 3928,
+      "sha256": "0aba60f08a76bce85ed307a726e4b8cd9df1c8013a75a5136d7a6b6c1f233989"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/tx/results_hdf5/tx.cfs",
+      "bytes": 5808085,
+      "sha256": "86fd4c45488c9792a5089df82ef842892aba9f59bca51bb9f5b22b9a8107c4ae"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/field/tx/tx.xml",
+      "bytes": 3794,
+      "sha256": "b823ad03ad26f889dd4723be3bd2809b771e8b8eafd117eda40386e91664bd54"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/layout.msh",
+      "bytes": 636070,
+      "sha256": "6a7223e3a35bf90b79950325dccd903884a70ab0a52bcdb6f77e4e54a7b96b3b"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/impedance.log",
+      "bytes": 2212,
+      "sha256": "8bc58a75b37a56453e9bae49c13d9046703724cb30d5baa0da7c834a9bd34d9d"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/impedance.raw",
+      "bytes": 12307,
+      "sha256": "429ad8a26a215a4a1d44a3de89932511e0915c9fac1d3ed83c9a50606f4695bd"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/receive_loaded.log",
+      "bytes": 2232,
+      "sha256": "874793a2c4b7bcc79087e0ef4cbf911eb150e1fbd3e08998a1e119de22a8c188"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/receive_loaded.raw",
+      "bytes": 12813,
+      "sha256": "140874ca9ecdbc63c194af96a454fc1726c446c875693ed096e902727482f03f"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/receive_open.log",
+      "bytes": 2224,
+      "sha256": "a6cde55515e7a009555267123a8732d0d9488bb11797ca12c7b4c7bb40805d72"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/receive_open.raw",
+      "bytes": 12631,
+      "sha256": "f41ae56a367ede75c48166da35976dc93259e57f300520db139de8230c680ae7"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/receive_short.log",
+      "bytes": 2228,
+      "sha256": "5524962e67aa1cdc888df38c2c7a0012c812726d3ca21be6e5d854a14780ef9d"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/raw/receive_short.raw",
+      "bytes": 12631,
+      "sha256": "3a8696f2f977ce5b577f784ba0856331398fd7b2a50ed61c46f7dc49669c88c3"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/validation/comparison.csv",
+      "bytes": 19004,
+      "sha256": "cd0a1c2770b8c56bcf602ab1ca586428bc1b6a71d19b43d84e90192ce0e8c514"
+    },
+    {
+      "path": "reference/mems/mems-pmut-sensor/validation/validation.json",
+      "bytes": 3306,
+      "sha256": "23cef049fafcf5ea364f846cdb1ccb2ea672b0e72b4841ddfbb7395966fa98d2"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/circuit/device.sp",
+      "bytes": 477,
+      "sha256": "1f703056b29dbc45278d80a6c63c803f51fd1bd688132d602f27521bebc4636c"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/circuit/impedance.sp",
+      "bytes": 1116,
+      "sha256": "50d75ea92bd1a0ab08d3c356ca10fa1c6cf4821e0377d9623dd5faa49de415f3"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/circuit/model.json",
+      "bytes": 1284,
+      "sha256": "a4e6ae172dd972069a1504ff5e39a8dc0ae8dc7d01e334517dd247d4a954d3f9"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/circuit/receive_loaded.sp",
+      "bytes": 1141,
+      "sha256": "10225e4122cea3133d7dd3f77f6bb0160fad39412b9b1718c839b8e53fc0a613"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/circuit/receive_open.sp",
+      "bytes": 1123,
+      "sha256": "1e771b6a3076fe99591b6f7414b160681b3ad642e4e3134abb785b92c2b0cf3e"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/circuit/receive_short.sp",
+      "bytes": 1112,
+      "sha256": "1dfbc9d2f74946f77e37dc066173e5cd3b4c7c3d323622a8608fff2d023919f6"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/charge/charge.xml",
+      "bytes": 4062,
+      "sha256": "84b9183a26e39c2a6776f5dc92bb05bbff2ab03e9bb2ef5b62c8a19bad229fea"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/charge/results_hdf5/charge.cfs",
+      "bytes": 3789045,
+      "sha256": "f779ba3784a4984163a7086de4b1176ca3543df15218d752b68184c06d860f8c"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/execution.json",
+      "bytes": 3700,
+      "sha256": "1ea444f674cfe276119ed83fee9d9b984281775ca290f7652fa87168bdcb8ad7"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/field.csv",
+      "bytes": 28842,
+      "sha256": "ba4c21a3e482378a1bd5ba4add5bd0890f5d7b3c482717b752328bb36bc56b2c"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/frequency_ledger.csv",
+      "bytes": 3116,
+      "sha256": "7eee323173d117698bbfa9f3197cf45816a70c591ca3d138785712f2b813bf1a"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/materials.xml",
+      "bytes": 2623,
+      "sha256": "03a3aaa2bd68dce35db1fbd34fa437353dcb6d37b59f47594b9801699b5e4f1f"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/mechanical.msh",
+      "bytes": 324297,
+      "sha256": "1bc3f63d42361e205895395b40cde9fa6255c09defb88ce10bbb086cced99c94"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/port_checks.csv",
+      "bytes": 3435,
+      "sha256": "f28840759c33366e37f55b694184a6cb20bf0dfdead05ac08e22bebb738b80aa"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/rx_open/results_hdf5/rx_open.cfs",
+      "bytes": 3791037,
+      "sha256": "e876ee11cd5230f4108f4f091ba47ed4f6b7ce2f323119fbc9cdcdc1cb7c9e05"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/rx_open/rx_open.xml",
+      "bytes": 4133,
+      "sha256": "c4919e773d9e2342b0bc5dc53efd51a10d248e4fd3222bcffe7ef01d1c8cf71c"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/rx_short/results_hdf5/rx_short.cfs",
+      "bytes": 3793509,
+      "sha256": "f1c81b6945b7bec1cdb9e75be9c41ed120e5397bb30656f03a86d775f408024f"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/rx_short/rx_short.xml",
+      "bytes": 4142,
+      "sha256": "5a95dc9725c1b875fc04e51e980970e5cad16e2b6e1692e4ff6f05d68d589c2e"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/tx/results_hdf5/tx.cfs",
+      "bytes": 3792693,
+      "sha256": "a24b8ba68508d8bae4b4d103e0d603feb5c1d7c654142cfc7939deecff360e33"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/field/tx/tx.xml",
+      "bytes": 4022,
+      "sha256": "78ace877eeb63e947ecc25f376f3b90c8f3b5b696b6d7e39de194401ba494ea7"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/layout.msh",
+      "bytes": 288247,
+      "sha256": "d7c4a3d27d305e2e313a86a4c849358e1493a185c3572f3d37e6126bb734fb86"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/impedance.log",
+      "bytes": 2728,
+      "sha256": "e11479218c86d04a8465db989bff954e6259e82ace29496328536af748cda76b"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/impedance.raw",
+      "bytes": 16277,
+      "sha256": "dcf8374792cc6ae2e8229df0eb2a74020208862427bdc38a8ec7816bff407005"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/receive_loaded.log",
+      "bytes": 2748,
+      "sha256": "c1d803823a7c0581c0dcd12041c081bab1c51ece76acd0895573a788ca1f45e6"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/receive_loaded.raw",
+      "bytes": 16948,
+      "sha256": "48f6ab2352733ee5e801435911f406d3f69970a04e34a9c4e916deb4195d5b6c"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/receive_open.log",
+      "bytes": 2741,
+      "sha256": "8e94eb0db66273681a84860ba6da1367e068eb4f5e6b84bf39b2d78c0fa9fe04"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/receive_open.raw",
+      "bytes": 16710,
+      "sha256": "26e0a03615ac71600033421451e5b54e869eadc22d8e5066df980e55852c9cb9"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/receive_short.log",
+      "bytes": 2745,
+      "sha256": "3f5e079ac71525af2a9736b012758614829e076641aef92d08969864ba200a01"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/raw/receive_short.raw",
+      "bytes": 16710,
+      "sha256": "5ffa3ef00f371f727219b4e7189872711ac3a3c5f7fa96110ddc0fda0ceb8e5f"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/validation/comparison.csv",
+      "bytes": 25192,
+      "sha256": "f14d9e9c4184336c21fa0d0cc2ab28c9427f3746f55d6ccde7000a0830751844"
+    },
+    {
+      "path": "reference/mems/mems-thin-film-pressure/validation/validation.json",
+      "bytes": 3312,
+      "sha256": "285b50e2fe32220a2f88200b880759f17ef43517c7f1bab76628673b883d14be"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/identity/comparison.csv",
+      "bytes": 8964,
+      "sha256": "1d4bed10c1c222449f39d6c016065466a104877e7e8a00d857b552e242e84a8c"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/identity/validation.json",
+      "bytes": 1477,
+      "sha256": "5f168caca1d9034599d55fb7a1c8f40cb85ed3f3e741089a1213fafcfa6f45a7"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/invalid-mismatched-grid/validation.json",
+      "bytes": 624,
+      "sha256": "74ae705bd19ecb30a2e3b1b727c52e26744e1cda79c8695a38f8d32c7fa5e957"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/r600-r1-r15/comparison.csv",
+      "bytes": 16561,
+      "sha256": "10bbd4ae9e9518290bd0bc07bcc33be9c530257284dd6a9c564f441d80720f31"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/r600-r1-r15/validation.json",
+      "bytes": 1636,
+      "sha256": "43191567e14659877839861fcff47b616eab74bfdc9d89dcebe46d53a72fc9d5"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/r600-r15-r2/comparison.csv",
+      "bytes": 16592,
+      "sha256": "b0b10d32fd62955e0c869f8859b351c7f68782d32f9ee8a476250bdc2cf33610"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/r600-r15-r2/validation.json",
+      "bytes": 1628,
+      "sha256": "e7d585fb7b3b6a021946a660cc1d15f2d50ed04a12e9f4a7e3ac7cab6f20dee8"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/r715-r15-r2/comparison.csv",
+      "bytes": 12704,
+      "sha256": "e84157ae5d3065832089262af40ee64ff9c34f42d0c7baf67235d9182c8a2f63"
+    },
+    {
+      "path": "reference/mems/native-mesh-acceptance/r715-r15-r2/validation.json",
+      "bytes": 1591,
+      "sha256": "c44ac0d5237717b67f7fbefb2158819b26480bfa42d8d4a147a72a74a9bee6f2"
+    },
+    {
+      "path": "reference/mems/pressure-scaling-check.json",
+      "bytes": 744,
+      "sha256": "8340c09934053d314a71d2cad85c7b91f3922a90966fb080c1c34ab8b1d98dad"
+    },
+    {
+      "path": "reference/native-runs.json",
+      "bytes": 2021,
+      "sha256": "7b00b69c93d40f138f0f6b07533ef9abd75ecf65c7fdc5a67b044578c7cc3cdd"
+    },
+    {
+      "path": "reference/saw-native/01-input-status.json",
+      "bytes": 976,
+      "sha256": "e40e65d6b9b0716148bb396a151fff2f26852f9bfc4f9eeae4aa796eb3a68f42"
+    },
+    {
+      "path": "reference/saw-native/02-field-status.json",
+      "bytes": 3592,
+      "sha256": "1fff4f6d767ff7dfe739630f83e86cab4243f7a9f341eb7cb6432373c5b1d4ca"
+    },
+    {
+      "path": "reference/saw-native/03-fit-status.json",
+      "bytes": 5466,
+      "sha256": "3c05c5ddcd2464ab0d140cb1d102c58959bc85fa57d1c5c3f131f60e0dacd28e"
+    },
+    {
+      "path": "reference/saw-native/field_y.csv",
+      "bytes": 15906,
+      "sha256": "d7a0ba5cc987b153288d0bfbd44cd8a64771a0486ff87933a6a60278edba16a9"
+    },
+    {
+      "path": "reference/saw-native/field-spice.csv",
+      "bytes": 92491,
+      "sha256": "017498d16ce9639071e760d374ba2e77edc4e1794ee78ac499ee2bd307d95ff2"
+    },
+    {
+      "path": "reference/saw-native/frequency_ledger.csv",
+      "bytes": 4807,
+      "sha256": "61590493b36b2b0d2d98a43d2f97d3628cf3f09bc1f7fabdd52849bc0144871c"
+    },
+    {
+      "path": "reference/saw-native/loaded_tx.raw",
+      "bytes": 19555,
+      "sha256": "7ee6d426aecba829d2a1eb26fee1912bf2f5a04b1ff8ad895d43f3d91eaacfd3"
+    },
+    {
+      "path": "reference/saw-native/loaded_tx.sp",
+      "bytes": 21810,
+      "sha256": "b6102ceac68676a0cf0dd9a2fa1a49f470326afa9d4c921193d1f0952c016ba0"
+    },
+    {
+      "path": "reference/saw-native/port-model.json",
+      "bytes": 248,
+      "sha256": "9b5aa49a29d36edd609a6645dc722f532954940e94560ce53328f43d32bbe847"
+    },
+    {
+      "path": "reference/saw-native/port1_y.raw",
+      "bytes": 19471,
+      "sha256": "d2f6cdc857e5b6db5366dcc6a4febd4dcb3ada4f3a59eed65b8a84e65978b498"
+    },
+    {
+      "path": "reference/saw-native/port1_y.sp",
+      "bytes": 21754,
+      "sha256": "4eab6694d61ea7c2ba83e0cc5ca0ad81ba1a6c24856015be58dda09a02218101"
+    },
+    {
+      "path": "reference/saw-native/port2_y.raw",
+      "bytes": 19471,
+      "sha256": "4a4a1071c68a10c1f30129b99623b3c069fe49ff5481ef6b9a9c8708c4c55fe7"
+    },
+    {
+      "path": "reference/saw-native/port2_y.sp",
+      "bytes": 21754,
+      "sha256": "12539d491f02f91ad8fcaee8d19976fb67fb4058c289d6b149f9a701cad2573d"
+    },
+    {
+      "path": "reference/saw-native/propagation.json",
+      "bytes": 1007,
+      "sha256": "82957f0e74de6dc62eda95df61b118cf04f117782c68e99c66c13355d6a32a28"
+    },
+    {
+      "path": "reference/saw-native/response.csv",
+      "bytes": 42973,
+      "sha256": "dd7c752ecde0a592526ee636fcf2abdd3cffcbdea054dcc179197695641dabab"
+    },
+    {
+      "path": "reference/saw-native/saw_model.sp",
+      "bytes": 21500,
+      "sha256": "1027ed86531f38111ea148c43e5c719711c9ed054e3eaf8075bdc02baba7120d"
+    },
+    {
+      "path": "reference/saw-native/surface.csv",
+      "bytes": 3465799,
+      "sha256": "ecb96ef38b697d4d96116db94f59dc9d2515b18b191135c3347633a3ed888127"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/clamped.csv",
+      "bytes": 3936,
+      "sha256": "bd5df6940595e2b360f117b631673f2dded08cbe9948fe7f0b9bf96ed14bbf22"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/coupled.csv",
+      "bytes": 4860,
+      "sha256": "e662c27ef2657c94fbad6866d2adc0c8a77e8a9d37b1a3b6c96e07df3d4ded84"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/diagonal.json",
+      "bytes": 2671,
+      "sha256": "9d32947b639f125695eefa777319aab12942e276b0e177f4bb5c5993b68c764c"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/identification.json",
+      "bytes": 636,
+      "sha256": "efed6acac5af56a4ca363900bcb5d54c864340c6bcfc16cb1247421428035597"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/loaded_tx.raw",
+      "bytes": 6256,
+      "sha256": "9c67113d50ecd6889b90d40a281086609d0b4b6aae06c0a5fdb1d7693fac5b53"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/loaded_tx.sp",
+      "bytes": 4753,
+      "sha256": "b5679fe68aaa3c57fe72b78a6eb0c64de1b34c510e7cb40b51b84c6732f9df86"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/params.json",
+      "bytes": 115,
+      "sha256": "bc54c8be59ee5008d0170ac41fbe567249774ef18a8824543ea91af819a65dfc"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/port1_y.raw",
+      "bytes": 6232,
+      "sha256": "bffb8c8670e087a90a166cee8817b6ec1dd84b8943ae499b5384bf17fd7c5b25"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/port1_y.sp",
+      "bytes": 4697,
+      "sha256": "8a0e70ec06724175b3306d99b919888959e656ede65f994c27c38c8dac693f49"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/port2_y.raw",
+      "bytes": 6232,
+      "sha256": "931d99bbd625cd597ccf4349a3ffbe84a5c9346d1aa2894c08eee9e4ccf78bba"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/port2_y.sp",
+      "bytes": 4697,
+      "sha256": "7e99ee5a4fdd0de27c4a888c70e4b455c577d67c049b49f222bb8a9b4fb20627"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/propagation.json",
+      "bytes": 1027,
+      "sha256": "b015d311289db6edf0cda717d00fbd81dd57073f29c461164c35079bce428b1d"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/simulation.json",
+      "bytes": 106,
+      "sha256": "07c32630fed8552b012536cfc6bd7d33cb51a9355e6d18dc466be3dd94961d6e"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-0/surface.csv",
+      "bytes": 164600,
+      "sha256": "8ed1e1492964a25af49a956bf3561f28486e834d8fd0430745e1cb9669a570be"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/clamped.csv",
+      "bytes": 3991,
+      "sha256": "7649e979418a5836788e4b6c7329192d52307eb84388993727fd30bfe60624d0"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/coupled.csv",
+      "bytes": 4931,
+      "sha256": "c98c08d56e8c416f3a7fae85ee279b95aafffc05282d28f37b2c00522ae44ec9"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/diagonal.json",
+      "bytes": 2704,
+      "sha256": "c9ae684d07600aa769cd3a6b5c8a2a99e49bef343e711babcad78ccc0bcb41a0"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/identification.json",
+      "bytes": 636,
+      "sha256": "fcd610b3bc62454a41a5490b194097a2cde983175ec7d5fb823724745e4eb5a1"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/loaded_tx.raw",
+      "bytes": 6240,
+      "sha256": "c7660d9619b5b50d48fce8176e202b738016a3289e0f4d2d0f49b1f6340481fa"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/loaded_tx.sp",
+      "bytes": 4872,
+      "sha256": "73680b0f3d7033932e2eaf4f3caa219503ac25fc9fe5abd1039edf1f5d9ec74b"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/params.json",
+      "bytes": 127,
+      "sha256": "5f49566e47c37dc2a36a531f7599752660be7245fce2711ea5a77646420f9284"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/port1_y.raw",
+      "bytes": 6227,
+      "sha256": "96a719119400b230b59fcb38a30d9beaab3345e3df20354eafde1a6e8f45a56b"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/port1_y.sp",
+      "bytes": 4816,
+      "sha256": "45494eb329aeec5c1287ededdb49569fc76bb0d255d20111bdbc408a163de5c8"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/port2_y.raw",
+      "bytes": 6227,
+      "sha256": "b7d8f9e3c058f57041ed67168e6cf6709aca79e0027ae26cd689f62bc3fc9f4b"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/port2_y.sp",
+      "bytes": 4816,
+      "sha256": "3ec0c434a83d4a367dd465d3facd5dcca530d29b9b4b887b324f0b77b1d8f5d4"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/propagation.json",
+      "bytes": 1037,
+      "sha256": "a92787fa38af98016088ca1f01b55e682928dda141a91408f5c28d711c5833dc"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/simulation.json",
+      "bytes": 109,
+      "sha256": "38c7f92ccb1322859934efc74e7505c94b9e876089411c8030bb96c91449fd63"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/case-1/surface.csv",
+      "bytes": 248365,
+      "sha256": "428eae78b63526aded8a831c7cdf6b83080a2738c1a224f3d5d3a4a5b9b59cdd"
+    },
+    {
+      "path": "reference/saw-parameterization-regression/summary.json",
+      "bytes": 1355,
+      "sha256": "b0a95e176799c5ac7a09f1016a02c4993d6b5511dc88abf75958913ccfdcd6d3"
+    },
+    {
+      "path": "runtime-lock.json",
+      "bytes": 1240,
+      "sha256": "b396fbfde324073c25eee4491ec63d4182ff1b1ac8cc70424043a49c8bb9b2d0"
+    },
+    {
+      "path": "runtime/gmsh/gmsh-4.15.2-Windows64/CREDITS.txt",
+      "bytes": 12688,
+      "sha256": "424b87009450302d59eda4d29a9e6f960f6c2e94d434c639c29bcfd80b7ca36f"
+    },
+    {
+      "path": "runtime/gmsh/gmsh-4.15.2-Windows64/gmsh.exe",
+      "bytes": 89458688,
+      "sha256": "317c43391e5b1fab3a1dd80dc5245dad6e2d087910f4b8ebc234bd6d4b8f41a1"
+    },
+    {
+      "path": "runtime/gmsh/gmsh-4.15.2-Windows64/LICENSE.txt",
+      "bytes": 19460,
+      "sha256": "7fefa67a6c607068a33ba27e0a18aaf8596aa051f7cf2abcca094a3a484c5870"
+    },
+    {
+      "path": "runtime/gmsh/gmsh-4.15.2-Windows64/README.txt",
+      "bytes": 439,
+      "sha256": "4ab117dbb4c16edcd30c23d49726b345756acec90d82cb808eb8a8651acdca11"
+    },
+    {
+      "path": "runtime/hdf5/h5py/hdf5_hl.dll",
+      "bytes": 127488,
+      "sha256": "a16b6e7766ff8cb2fc4cb65900e97164c846ced172c9772923d0c4414793b764"
+    },
+    {
+      "path": "runtime/hdf5/h5py/hdf5.dll",
+      "bytes": 4066816,
+      "sha256": "ef757c52597727566a0c03360bc0006df49760feaa08d807164eb418df59d468"
+    },
+    {
+      "path": "runtime/hdf5/h5py/z.dll",
+      "bytes": 85504,
+      "sha256": "66fe9da060c1f8175570e279c85dc3feb3ff5887eb9836187270b3e7fb7e3411"
+    },
+    {
+      "path": "runtime/hdf5/licenses/LICENSE",
+      "bytes": 1550,
+      "sha256": "b773bc7cf038637a7fd8087648cc28e05f0f24d53770d1827147a40a1d268ab5"
+    },
+    {
+      "path": "runtime/hdf5/licenses/licenses/hdf5.txt",
+      "bytes": 3835,
+      "sha256": "d7c1924744336633bbaac5626107ab55c961715abc9f71744443e43a4db3f194"
+    },
+    {
+      "path": "runtime/hdf5/licenses/licenses/license.txt",
+      "bytes": 1773,
+      "sha256": "9a6333afbf5c391994fe3e9f5241accb8c22a23eb50b2e7e9b00ea57dccf29d0"
+    },
+    {
+      "path": "runtime/hdf5/licenses/licenses/pytables.txt",
+      "bytes": 1673,
+      "sha256": "635a613f100d7ee01946fa52413f612cfe402b01f5cc139c221898f25d04b057"
+    },
+    {
+      "path": "runtime/hdf5/licenses/licenses/python.txt",
+      "bytes": 2547,
+      "sha256": "f44efbbdac3232645854843bec8e8a206621aab6c5d5cc3e4c3e838a2aa6d0cb"
+    },
+    {
+      "path": "runtime/hdf5/licenses/licenses/stdint.txt",
+      "bytes": 1419,
+      "sha256": "30b76942adcfe2517aa56e7a81644b412a2a29d14ac5f0d299a567ec54a295e5"
+    },
+    {
+      "path": "runtime/hdf5/licenses/lzf/LICENSE.txt",
+      "bytes": 1589,
+      "sha256": "d7b37a2bda245d5199b84a04cf4d91b899b4ad687076c8e0a92d792b521fd464"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/bin/libomp140.x86_64.dll",
+      "bytes": 698784,
+      "sha256": "644c49149f8a5d9275a83e9331a0adbd14620f930190e985d30b842107123597"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/bin/ngspice_con.exe",
+      "bytes": 7641600,
+      "sha256": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/bin/ngspice.exe",
+      "bytes": 8585216,
+      "sha256": "fa4f083058c1799d9f6da7ae2a99e3034b7bb92d056095de7d2df59e6f627d49"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/bin/samplerate.dll",
+      "bytes": 1592320,
+      "sha256": "2e24802f94b584173de7358a5f26d3147226f417dcebeb69bee98994022483ce"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/bin/sndfile.dll",
+      "bytes": 2603520,
+      "sha256": "4e3bd2de8e1485110eaebef8e1239471f73d608773831c323bf528e05645655e"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/analog.cm",
+      "bytes": 314880,
+      "sha256": "ba754b0470e0962a9e14c3453cbe038e08d77937e87f8f80428ee6f2ff021a78"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/asmhemt.osdi",
+      "bytes": 248832,
+      "sha256": "7be080f3074a85e65b92b515aba48fc8685d8efc2cccfcedb7a2bd63ee8fc8c6"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/bjt504t.osdi",
+      "bytes": 137216,
+      "sha256": "485fc09299dc2883e127ad12934cd06e12b66b806b8fa88c62fbf184b19f6a03"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/bjt505t.osdi",
+      "bytes": 168960,
+      "sha256": "8bfac2bc369f6c2817ad191e51afd9df507f2350c0055b3505a9ade148c92474"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/bsim480.osdi",
+      "bytes": 367616,
+      "sha256": "22641c0cea599668090fb83c8b70d512f970574b3bfdaa56bbb07254c7ce5875"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/BSIMBULK106.osdi",
+      "bytes": 410624,
+      "sha256": "9fe992e47e8c4ceaf5b8b3a74baa78b07e8d55c9919b8fad19bd6fd76e1719c8"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/BSIMBULK107.osdi",
+      "bytes": 446976,
+      "sha256": "43d97bf9046499129611d13d15b00fcbb162006d2f363bc4fbb1fb55e6de2467"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/BSIMCMG.osdi",
+      "bytes": 674304,
+      "sha256": "018219f3ce11032fed765b12be46727ca8c50e23028c94578daf027df93128a8"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/digital.cm",
+      "bytes": 335872,
+      "sha256": "fb205d4c848f6616595f24cd0b8f2d9b6130694aac00798f51d6f597136d5549"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/EKV3.osdi",
+      "bytes": 183296,
+      "sha256": "ed6251a8a164f1cc25abfe252d92219acfc8fdce463f88e96fd76d3537ac2e3f"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/HICUMl0-2.0.osdi",
+      "bytes": 103936,
+      "sha256": "42fe057e27101f604affdca07b0ee9a6d8e2879adf307e1fa7a0a6cb520f28ab"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/hicumL2_v31.osdi",
+      "bytes": 146944,
+      "sha256": "609f3dfb491eaf954a67b2bd56e21a09bfd15374960f7ad9be317a05c56a3351"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/ivlng.dll",
+      "bytes": 144384,
+      "sha256": "3d80d5049b058b1d9b3457be762a0504ed64589516e911c03b2894d6248def68"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/ivlng.vpi",
+      "bytes": 152064,
+      "sha256": "df043436e34f6441197fce93894fc8d500707bc99d04356536e31fd3e9d7bf4c"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/juncap200.osdi",
+      "bytes": 90112,
+      "sha256": "55972abf968b2cd58eed7adf95af4a6c0acd058196fa2bc5ae70668fced62af2"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/mosvar.osdi",
+      "bytes": 81920,
+      "sha256": "bb19a7f81ac0276f456ba638e23585fc007c06f5e3a1351b2e10c547a087a896"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/psp102.osdi",
+      "bytes": 285184,
+      "sha256": "e078a3e1bcecd0f1a4312dd2f619b53830078a8312211323e75a07721892e03e"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/psp103_nqs_gmin.osdi",
+      "bytes": 788480,
+      "sha256": "da6e9d3dc934e197b0b7502b89c0bd5a5d9d2c0a99e72b2eeb48e83bc60f5573"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/psp103_nqs.osdi",
+      "bytes": 845824,
+      "sha256": "4723e4633b337abe056040d83c3af71d129637b7e4536fbbc9142bfb77c5e621"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/psp103.osdi",
+      "bytes": 509440,
+      "sha256": "68843e476d0dedff3805060e80bf9911961647dca216b4fd7ea9ab98f4f0b213"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/r2_cmc.osdi",
+      "bytes": 30208,
+      "sha256": "1c8c36ee5096c9a28145021dc8f04bb177e462d2bb40d022b718c587c5e47ffc"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/r3_cmc.osdi",
+      "bytes": 95744,
+      "sha256": "8b9b4bd7a64c120befbbcb8a907492258fa27a9e64627744b7abb5705dcf3c6e"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/spice2poly.cm",
+      "bytes": 107520,
+      "sha256": "20c19a82c60921915f5423693def1c818d5973cd833234715c74007c5f25bb50"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/table.cm",
+      "bytes": 219136,
+      "sha256": "ad6e5b6a30453d9e83692259e2f5898ae8f4cf9c35fba9209be705b6cf0ad77b"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/tlines.cm",
+      "bytes": 233472,
+      "sha256": "c6acb748d815d1ebe16afd412440caaafba14f6d68bdf9a67d82b4d1255a2290"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/vbic_4T_et_cf.osdi",
+      "bytes": 81920,
+      "sha256": "520cf2f3af0e38abb72760bd0d847aa52c8110a3f6e6abfcec035a4e5614055e"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/xtradev.cm",
+      "bytes": 201728,
+      "sha256": "0c7cf30504d1bc8a3ff05ce5760fe4455d58de5d6eb1d5dd9c270f310c415087"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/lib/ngspice/xtraevt.cm",
+      "bytes": 142336,
+      "sha256": "008da27af00bf5ea370ab145bedde5b4186504aca52dc51165088bfea509fe34"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/ciderinit",
+      "bytes": 490,
+      "sha256": "d42fec7b8961b9c9c75f7b1b1919042b9217e439cca9c926312bfb33a09afa1d"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/devaxis",
+      "bytes": 1278,
+      "sha256": "aa695d4ddc7ccbda9659491b1010234680d19041411829436c596c0d17832ee3"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/devload",
+      "bytes": 355,
+      "sha256": "92b4b0eecd317e0099d60adb06a289e8793fcc0d6b91c38106e16baf7c6a1290"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/ghnggen",
+      "bytes": 4369,
+      "sha256": "b875cbc5a3ce59535720dfbf960198b2925b0af3b6075b77fcb273a5011accfa"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/setplot",
+      "bytes": 1015,
+      "sha256": "b8765ee62d06c5b98dd56fea0673c66a85e18010ba693a5c1e76b6a8c3e11d4b"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/spectrum",
+      "bytes": 5271,
+      "sha256": "0da086eec298834c734125a4d1ed1b3a6da6bfdb724abf1161f4381a10c115e8"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/spinit",
+      "bytes": 1122,
+      "sha256": "8107a9b6a05e34da5865fe2fe467bfa11d0e3dbdabb705039de62cf19c5ff6f7"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/spinit_",
+      "bytes": 655,
+      "sha256": "b18ac1e026624d86d2a58af35dd4963605c4a3a0ff09435c1756ac2f181d6509"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ghdl_shim.c",
+      "bytes": 7830,
+      "sha256": "bebdaedc4e62c6150858a665a88cb1f5dea77759a1aa628af4e019c3d2bc92e5"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ghdl_shim.h",
+      "bytes": 2893,
+      "sha256": "399461a5335cdd4d58f0b274ec32636aba0f220a966b9fda7b1c52286deadaa8"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ghdl_vpi.c",
+      "bytes": 11502,
+      "sha256": "2e50750b76f44e5526bae651af0eaa1ae165a86a2222f5df9e3d6ebfa4bbf88e"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ngspice/cmtypes.h",
+      "bytes": 1300,
+      "sha256": "268ca5c099d9d2e19bef436abc81261195c4ac5e237a5489786331de8d22b371"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ngspice/coroutine_cosim.h",
+      "bytes": 800,
+      "sha256": "78de72acfb12c09155f46b53821d8ecab2b596423ce93c995384dd971550716e"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ngspice/coroutine_shim.h",
+      "bytes": 4262,
+      "sha256": "312cd4c02bb77aca1b2cf094531a7f062fa1624153cffd9d037c91eece461ada"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ngspice/coroutine.h",
+      "bytes": 862,
+      "sha256": "7cf5658515a0896da730a9c7b8017472ba96a10015a3f612090676fd37292176"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ngspice/cosim.h",
+      "bytes": 2894,
+      "sha256": "1fdf5e534cdc4a6f77b5d8177152107722f192a2b9e3e7a7fa007d093e13a425"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/ngspice/miftypes.h",
+      "bytes": 4945,
+      "sha256": "00d359e8e2cc9db6296687b2c3268d7ff0412da99ad9b88fde377e98b2ff319c"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/verilator_main.cpp",
+      "bytes": 301,
+      "sha256": "56e82412e91fb36e0a43e159ab19b66b3fbcaf8ce4020ce8764d073ad1904705"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/src/verilator_shim.cpp",
+      "bytes": 6450,
+      "sha256": "ddf28192068013b402f1481be2530407036c62a6ac0bf9093fce59f90174c77e"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/vlnggen",
+      "bytes": 9335,
+      "sha256": "a73f0eec9c15256dd0e64487fe778d2ccbb444da11c2e9beaca6ae2d25f9093a"
+    },
+    {
+      "path": "runtime/ngspice/Spice64/share/ngspice/scripts/vlnggen_msys",
+      "bytes": 7926,
+      "sha256": "89438417459a6bd375ae8297c4b51716d31ffa782eacb6ec0e377800e02fe43d"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/cfs.exe",
+      "bytes": 161922048,
+      "sha256": "ba5c6c09184131857b04f042c59adec5d210cfd444d31684ea68e07fc8d6df56"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/cfstest.exe",
+      "bytes": 16556032,
+      "sha256": "bb2473ad7af4f8ca4347bbafa5a4ec2b99549e033832b6d5d52c4ae444c0a7c7"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/cfstool.exe",
+      "bytes": 150840320,
+      "sha256": "586df548728ee30292a09a8947538e3cf07a9da805d875101d1f0aabc17218c2"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/coinmumps-3.dll",
+      "bytes": 15593472,
+      "sha256": "40061161bebba2b6728a202881b036f2a84fdb9d5afd3f596ee4b41900cb8646"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/concrt140.dll",
+      "bytes": 324208,
+      "sha256": "2405355f0a58067b258f8df33c327e3a3d716eaac5a3a5aebb757842d85bd376"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/ipopt-3.dll",
+      "bytes": 110377472,
+      "sha256": "73f946242ff9403573d41e6e4483e19a21a1af44a2aedbafcc42d3737dafe599"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/ipoptamplinterface-3.dll",
+      "bytes": 573952,
+      "sha256": "874bd7be75c8e847425edc6c5d94d3f2a7f0a66909600c416945b1322a1a9224"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/libifcoremd.dll",
+      "bytes": 1291656,
+      "sha256": "aaa9b0aa477a574ee6587c97a225561fb4247a007d7586ce1b5c5cfb31cdc728"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/libifportmd.dll",
+      "bytes": 406408,
+      "sha256": "1dc504e43133fbcd6628de3343cc589f1cd773d40cef2eeac7283088c5ec4f75"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/libiomp5md.dll",
+      "bytes": 1310600,
+      "sha256": "f608eedb25e44de3db1d3db984ac113f3a8406a92ea87061a77f390852fe1174"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/libiomp5md.lib",
+      "bytes": 267914,
+      "sha256": "506c9dab06f2402283521cac390e620573272bfc9af3581792439126ae2c722c"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/libmmd.dll",
+      "bytes": 4087176,
+      "sha256": "e2b0066f3f4479439d5f008c74482b78ed13203d62c2ecb480cc12b4d78a01fa"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/msvcp140_1.dll",
+      "bytes": 35952,
+      "sha256": "bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/msvcp140_2.dll",
+      "bytes": 280200,
+      "sha256": "3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/msvcp140_atomic_wait.dll",
+      "bytes": 50304,
+      "sha256": "640b2aefced484d0368eea5bdd06addd0658a3a70a49256e560d6923b404a479"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/msvcp140_codecvt_ids.dll",
+      "bytes": 31872,
+      "sha256": "f2069a52880ec885ee7f0511186100eb7fada0411a2b4948fafea7735b878a18"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/msvcp140.dll",
+      "bytes": 557728,
+      "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/muparser.dll",
+      "bytes": 296960,
+      "sha256": "6849c9f325b54158650529edada0c320a5ee9ae89228e26d2e60e0664209f886"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/sipopt-3.dll",
+      "bytes": 345088,
+      "sha256": "d14730b33690c57891dbee9be4e2390e59b5fdabc7eae6412946a00a419443a8"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/svml_dispmd.dll",
+      "bytes": 18232712,
+      "sha256": "415dbc87ff6328fa45b69ca25a5861e5e25f50b348df67590abb99839efb9a90"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/vcruntime140_1.dll",
+      "bytes": 49792,
+      "sha256": "1f2d41c4aa5db0bc33ebf7b66d72943a817d7ce6cbe880502a9403823633093f"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/bin/vcruntime140.dll",
+      "bytes": 124544,
+      "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/lib/libhdf5.settings",
+      "bytes": 3802,
+      "sha256": "a0f71921ea18ba75e24d0a8ae7cb6794d2c8934dbb502fdedab0aa07c7a94c82"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/arpack/COPYING",
+      "bytes": 1937,
+      "sha256": "fcb3c6c7de1460cf7d0863c3c5996e518eb8015a2eced36911f3da178440b3df"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/boost/LICENSE_1_0.txt",
+      "bytes": 1361,
+      "sha256": "beb8e42e9d6b4284e03304d05a81a0755200a965fc8d0a5e0aea1e84cf805d6e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/dumas/LICENSE",
+      "bytes": 1093,
+      "sha256": "2d991be9fcc24b666c74053c5707cb8ee61543a75ca89637e46ebd089113d9fe"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/dumas/README.md",
+      "bytes": 2456,
+      "sha256": "a7c1ec06a7252d833f2831a77154c01cc649a348449e32b4cfeaf93d7231917a"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/feast/LICENSE",
+      "bytes": 1794,
+      "sha256": "d2f335b86aa0ed285057ca683be66e7e7a942119f1ef9ead6a65138120833a7d"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/ginkgo/ABOUT-LICENSING.md",
+      "bytes": 14087,
+      "sha256": "94e9013c5a94bc619a57dc23237201bc31d2f14670783962e522ec5c24c9771e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/ginkgo/contributors.txt",
+      "bytes": 1765,
+      "sha256": "b874d6f5d08ec25933119a01df0d9ba5155c26efe6716fefac6ddf7c649532b0"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/ginkgo/LICENSE",
+      "bytes": 1524,
+      "sha256": "c88ac23bca8a47cbc515fa21cf9bdad2ce2323487d1e581a08316a7fd8cb9109"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/hdf5/COPYING",
+      "bytes": 5623,
+      "sha256": "f7c9f901297bfeb86b566230582f1e3d0188f8f81767a318d7177c549042a9f5"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/hdf5/COPYING_LBNL_HDF5",
+      "bytes": 3551,
+      "sha256": "5ea8a2bfe77c9808e5a3c905c0a7da453f24ef25f2f9eb76b04161fedb6037b3"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/ipopt/AUTHORS",
+      "bytes": 4524,
+      "sha256": "0aeaa86400f58679b2d166920f091a71db3ff76b741c99ff51b355f21c43d654"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/ipopt/ChangeLog.md",
+      "bytes": 54948,
+      "sha256": "3d1830b5ddf0ecd3f834f28ee92a39b70ab2541bbb4fbcd3be7f62621616088e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/ipopt/LICENSE",
+      "bytes": 13690,
+      "sha256": "109b360110b6b8f61f858c54a792e85c7bac74a794cf944eacdd2909de41a49d"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/ipopt/README.md",
+      "bytes": 10223,
+      "sha256": "50bedbfe3f4388d98bf5309484f64ed3aea92b31d6261c1ce5f726be10705365"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/LICENSE",
+      "bytes": 1120,
+      "sha256": "17b7f39bcd880ab99384b4a44921d7d51c9cb6660a53bc8918cc59c802ccc268"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/lis/AUTHORS",
+      "bytes": 325,
+      "sha256": "1f69a8e6069486084f575859b1c28e9917026f595773d7eb7cbd5dfab752a647"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/lis/COPYING",
+      "bytes": 1767,
+      "sha256": "42438f8fee1d2a480efd198eebc85a47d7453c2f94470c622990b81d5397faf3"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/lis/README",
+      "bytes": 2603,
+      "sha256": "f9fdabf4ce651ec468dc1aea9ff4cd8e9f3dd273a2af951cf542c1f568b1030c"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/metis/LICENSE.txt",
+      "bytes": 659,
+      "sha256": "0ae4ac9049ec1b05c29a2eef542dc9fd674f09d45a65abeb7257fb4862b5f1f8"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/muparser/License.txt",
+      "bytes": 2391,
+      "sha256": "db67bf1429ea47aab9187335a6b50f5d969bd7b12e1091b73edaad84b424fe6c"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/nanoflann/COPYING",
+      "bytes": 1511,
+      "sha256": "2c3f5362c239f888feb4395f920f009e6ea1252d702530d271488654cb8186f3"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/nlohmann_json/LICENSE.MIT",
+      "bytes": 1097,
+      "sha256": "6f48a03625699eea99e599744efea0bf9c9dd67a669e65554df1cd726b8a2477"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/vtk/Copyright.txt",
+      "bytes": 1795,
+      "sha256": "fb3c1d41b57425cf3026c4bb4cd244c982a7a9475596424de5d1b7f32ea78285"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/xerces/LICENSE",
+      "bytes": 11560,
+      "sha256": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/license/zlib/LICENSE",
+      "bytes": 1024,
+      "sha256": "18dbd37f0ab175c37877e9053ff870a7de2809a3e9b9673b2696aa5009264638"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/SMSM_directions/TABSPHERE34635_test.txt",
+      "bytes": 1731700,
+      "sha256": "cb4d85711ecf0aa497613897706f90d941b2af0c8833a1281c34ef0ece589a7b"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/SMSM_directions/TABSPHEREI4S4_2562.txt",
+      "bytes": 128098,
+      "sha256": "502612d004c7e51936a78e02bbf5bcd37b146c706ce7c92aa94b29c9c5668102"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/CFS_Dat.xsd",
+      "bytes": 4824,
+      "sha256": "45549cf1a91a6a6eb0e94650c31a37dc3c82e671977d099ca36baf8e5e01edf1"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_Aeroacoustic.xsd",
+      "bytes": 5381,
+      "sha256": "dd0d229905f387f2fa1699c337feeca1a1d4fe17927520d36685819903eb4941"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_AeroacousticType.xsd",
+      "bytes": 1072,
+      "sha256": "8704ab9bd243cba7130b185d920981eea0773912309dbb5b87a92a867201e188"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_BaseFilter.xsd",
+      "bytes": 1451,
+      "sha256": "ee9d985c56a6cab09a0834b8fbfcb4065bc795ad55821bc1f2442a1e14270db3"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_BinOpFilt.xsd",
+      "bytes": 3435,
+      "sha256": "7bbc6450b87beb77477e58954392a81cf0c89d90e4109469455a0e004c4d20eb"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_DatMeshInput.xsd",
+      "bytes": 2348,
+      "sha256": "9e67ce60a413503f1b498d9e05631f5b49e2b5dbbe20e8365453a93ae1a3f369"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_DatMeshOutput.xsd",
+      "bytes": 2172,
+      "sha256": "6a63cd1b92b03891babd262af4a2951fc0e69308779c1d323e0c31040409a3f7"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_DefOn.xsd",
+      "bytes": 895,
+      "sha256": "6b85015e7289f5f15b560525b02b6c01daac6b15d7dc82e1063cb40582b61fba"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_Differentiation.xsd",
+      "bytes": 3979,
+      "sha256": "f464ebae66f273e934db52cebf5bd83aa62a07c38b7f006f00e582b4fe9e5efa"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_DifferentiationType.xsd",
+      "bytes": 973,
+      "sha256": "da746bdc78b6bd310168b220007f4e369c2b492fc49808ae78dc9c0d4e40471e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_DiffScheme.xsd",
+      "bytes": 2310,
+      "sha256": "c215e7fd9de57f99be5b67a39b909ebe420346a4224892115d7a4de3587757c2"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_FEBased.xsd",
+      "bytes": 1326,
+      "sha256": "ef305e23d9c783eeb5a0c710e7dbaf1f53b36d77d1895f4c5ada9d67860f2d0c"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_FftFilter.xsd",
+      "bytes": 4356,
+      "sha256": "916d0a12a8db6db18a6da8196900f0bdccd842f7731be252a1390a328fb79dfe"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_FilterList.xsd",
+      "bytes": 2956,
+      "sha256": "011c0e984bd5dcf0ca591f17be6a0d40e6b249de2c42939e23fc5dee10cdbdfc"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_FIRFilter.xsd",
+      "bytes": 3090,
+      "sha256": "b01dfa050336f344b9e6b471a521d8fbe5eb44c583107f1e4e8c02ad1763d155"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_GaussDerivative.xsd",
+      "bytes": 2695,
+      "sha256": "489471c142715944354b613280b974288a674edd2d7a435b6ea55d38d2a0c20d"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_GridType.xsd",
+      "bytes": 2151,
+      "sha256": "fe36e209a33c59156e9db11a0f6894bf0aa0216ac04afccfe2222660a4414059"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_Interpolation.xsd",
+      "bytes": 4954,
+      "sha256": "5f5759c3018bc5532159f570a300ef69b49a30d9fd520f6012f50ec2e08de834"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_InterpolationRBF.xsd",
+      "bytes": 2212,
+      "sha256": "4a2c721a6f5b4f288234ec64b08d1af1a6fa9da219d3867241b874d6c5c8445f"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_InterpolationType.xsd",
+      "bytes": 2758,
+      "sha256": "0c98ef45b71603f6f0cfcaa571fa502b8471747667712f61ba05af7c32143971"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_NearestNeighbour.xsd",
+      "bytes": 2497,
+      "sha256": "e332212d94a45f42a19e4203eaefcbbfc30f408f0473cc2b33ac52765c9c14d2"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_PostLighthill.xsd",
+      "bytes": 2575,
+      "sha256": "e22a913a81512752a489967b8d038b9c68a4840572e074f920dd212d68f86ce9"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_ResultDef.xsd",
+      "bytes": 2424,
+      "sha256": "199522eebf33f9c83a709d9a67c7eca1cc577381ba00643b9b557e1c3d724cdc"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_RotDomain.xsd",
+      "bytes": 1656,
+      "sha256": "b63b60ef11b4e1282251269d6f0683c04685bcec722455a4888b3e88740d6aee"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_RotSubstantialTimeDeriv.xsd",
+      "bytes": 1943,
+      "sha256": "4458d63f9bf3718c59ae409844b1e80a09d2e6d6bc63f5f78dde26c9f64440e0"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_SimplePoint.xsd",
+      "bytes": 974,
+      "sha256": "fee0aa9eded184e53b30a1cbbdda876990077b5d61f1e3cc416942489aa62d98"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_SNGR.xsd",
+      "bytes": 6216,
+      "sha256": "092358443a613e4287ecb872c61fe3d69259177fa25fe069762697c33d245087"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_TDeriv1.xsd",
+      "bytes": 2669,
+      "sha256": "67325bbc50c1aa8a510596822030d35d38d8a438f3f8f15d3a64c498f199408c"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_TemporalBlending.xsd",
+      "bytes": 2508,
+      "sha256": "c34a4beef6c4f90552f0026c6a5c32dd6c78626def0c6550cbbef308a94758ae"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_Tensor.xsd",
+      "bytes": 3728,
+      "sha256": "38b41897d20301c0ca6702d3e96cdcae46d7539a2aa7e9036d98cedfdc9c8941"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_TimeType.xsd",
+      "bytes": 1182,
+      "sha256": "caa99b78d8f4cf7a9dcd09bd316b5dd77b92fb90cd9143cf2e4ea194b98ec63e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_TMean.xsd",
+      "bytes": 2540,
+      "sha256": "46665547534302684a73535796ad5b7b6fe9cdeaf8885641164a504da2c9eda6"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Dat/Schemas/CFSDat_VolumeMultiplication.xsd",
+      "bytes": 2083,
+      "sha256": "eae568a372a830ff72dd139c59cb6a78c1dc6403210746e341b6e230aa47bb5f"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/CFS_Material.xsd",
+      "bytes": 4204,
+      "sha256": "cc8bb64247aafaa0e4636870da33b9e8e3f5c7d2bb92405ec82ca99093f733c3"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Examples/MaterialDataBase.xml",
+      "bytes": 55270,
+      "sha256": "562497d85b255e3f71e6e64f1e016f14236f8810bd8d14c337ea43ec48d570b9"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATacoustic.xsd",
+      "bytes": 4883,
+      "sha256": "35429241d9e902f27a217031438be1991711eb4cbe5e9005555fd6ba584d99f3"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATelecConduction.xsd",
+      "bytes": 2469,
+      "sha256": "6ef220107e4b839b6e3fed6cb87200e10a7c01b7c1fa1da1604cc352948838c2"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATelecQuasistatic.xsd",
+      "bytes": 1800,
+      "sha256": "b8c8a4629a2badeef3262792da4ad1f3a2198b75d4c96dd3da7f26364601a199"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATelectric.xsd",
+      "bytes": 2114,
+      "sha256": "7dff0cdce557d943fc0d8058804601fa36bd7ba1eea34986c7f6b342be704dd1"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATflow.xsd",
+      "bytes": 3104,
+      "sha256": "bfee0f40bbd7ae8ced47f3007db58ddb83d1275c6ae21dafc7888e6363c1aa04"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATheatConduction.xsd",
+      "bytes": 3334,
+      "sha256": "31b7834d9af49e37a601a5bcab3c81ad875081450fa7741031e03fd75e486d55"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MAThysteresis.xsd",
+      "bytes": 80960,
+      "sha256": "c82201b1410f9d992335b28ab9d3b85593fd38a3f8e74c7d2b51ff4f6b618d29"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATmagnetic.xsd",
+      "bytes": 10728,
+      "sha256": "8e8e6e10005249af6a6fb28d1b71728102e717c2ee6d2263db90f21fe26c9527"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATmagStrict.xsd",
+      "bytes": 866,
+      "sha256": "937c6cfe51a39a5919547fda0266d3a0276af3fdc3fab0c2a3f435fd9430dbdf"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATmechanical.xsd",
+      "bytes": 13490,
+      "sha256": "3c2fc1f74dd36d2e3363cce8f90fd971dd534106cd1d0c8ccb7b90a2975e26d8"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATpiezo.xsd",
+      "bytes": 4035,
+      "sha256": "f1a9c33355c331450598b9508cc0e7af99bf69674dacfe4245f65a8a5281e8d8"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATpyroelectric.xsd",
+      "bytes": 1428,
+      "sha256": "56620d787c7b5735bedaa7f6797daf22ca89f778cf6d7614b9da976fed53484e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATsmooth.xsd",
+      "bytes": 7679,
+      "sha256": "aaec555d068e9684d3419bb189ad258992cbab97a7b4e0876df5b6300d81066e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATtest.xsd",
+      "bytes": 1376,
+      "sha256": "b58a04898fbee8c57eb2ec67ad32c321679357f8a7fc52c4a2f806d1ada41ed8"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_MATthermoelastic.xsd",
+      "bytes": 1265,
+      "sha256": "13e6f437899819c5a551a1c40baa24b0b0c9373a761b32e2d0d633456f876b8e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Material/Schemas/CFS_Misc.xsd",
+      "bytes": 18777,
+      "sha256": "76b46a2db826b497ac9cb57779ecb2304b74a7962a896ddcb2e3ebde049416f4"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/CFS.xsd",
+      "bytes": 13652,
+      "sha256": "69f019f68764a6b0a2565d61b74f954b3487f5b6a83b342176cda633a4668b08"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Analysis.xsd",
+      "bytes": 46519,
+      "sha256": "cbe3247e62b744b0f5c9ce731761871b58d293e93176636d70ab8a800acb7f3d"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Coupling.xsd",
+      "bytes": 11076,
+      "sha256": "24e26159e7eb668250fd51710f4ad9555474eada186a1a48722b9c9aa83830f1"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_DirectCoupling.xsd",
+      "bytes": 36433,
+      "sha256": "8ff4eebd485d34c060755fde7fa7449a2314ec70dbd4dd1c805db0233b43d43a"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Documentation.xsd",
+      "bytes": 11374,
+      "sha256": "eff272c89abb58094bb6f2857ea7a386ce1cec447ac669d01a820dcc3b84d8b4"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Domain.xsd",
+      "bytes": 51926,
+      "sha256": "9ff1ab515ee0e6ffd49d48a43b1cd7949277434e6dc996bb0403b878b5b32a3d"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_ErsatzMaterial.xsd",
+      "bytes": 2018,
+      "sha256": "291d90d794f32d2c0a06f2bfa2019944daa19f22ad25d365171de36dd3396918"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_FePolynomial.xsd",
+      "bytes": 3972,
+      "sha256": "e2355d87d334697fef8771936ba30c7fb59eaefa7ed626752cf7fb05c9778f24"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_FileFormats.xsd",
+      "bytes": 60272,
+      "sha256": "7182de045195e384dd633da8a49e9cb39c86bce8dd74cc3be429448cf432c65e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_HystereticSystem.xsd",
+      "bytes": 68451,
+      "sha256": "e2e371f1261d6137e00e3234141bc1e84e062013d96e6c075d1760f4bef3a690"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_IntegrationScheme.xsd",
+      "bytes": 1253,
+      "sha256": "44e6732d574f1745add1bbe839660d8ac56a60acf817ed9c4136008d529c1631"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_LinearSystem.xsd",
+      "bytes": 31612,
+      "sha256": "f589750ff769a3920961f573a4388557121ac87921879d39d224e614986ce483"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Misc.xsd",
+      "bytes": 9539,
+      "sha256": "709ece6e8989c9f1fedd0733779eb343fa2e627901bcdd9dab0cc3929d80ecdf"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Optimization.xsd",
+      "bytes": 213161,
+      "sha256": "68cf65e80fb4591fee4c39ddb1c0bedcd2269c5a425646910a0775ea0f5a8be6"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEacoustic.xsd",
+      "bytes": 44239,
+      "sha256": "e0235ef9267a19b7a3937f48668b5d893f4f2e60641441a19b05c41fa964e878"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEacousticMixed.xsd",
+      "bytes": 18544,
+      "sha256": "b3f341aa5779e97e8740bc6e82508933b905abdb4a0ef4a9e2070999ebb725dd"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEbasic.xsd",
+      "bytes": 100657,
+      "sha256": "dabce45a22870ce5b5088212ebfd239622b2c3450a5b1564d34be713aae2076b"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEelecQuasistatic.xsd",
+      "bytes": 14174,
+      "sha256": "56f6873c9c8f1c098ec3bdb1fd60bf5179e3687cad1d3156db8ef18dc960a5ee"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEelectricConduction.xsd",
+      "bytes": 17743,
+      "sha256": "284e8f179f334fc48153e758eecd32fa14e4faf95712d922616a661d9b414d46"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEelectrostatic.xsd",
+      "bytes": 19248,
+      "sha256": "7b447d8b221b1b56cce7b5cc2bbe0f9310394fe1b76ef745b80c8677655c392b"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEfluidMech.xsd",
+      "bytes": 17413,
+      "sha256": "5fbaf2d6f678c5be348019d64fed6de319f3f5938d844e5e538c4aa0b3579b8e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEfluidMechLin.xsd",
+      "bytes": 33250,
+      "sha256": "c2b1a7e426260cd407db910c0105f583b569784c51509f27cf68c1ba7370e781"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEheatConduction.xsd",
+      "bytes": 23254,
+      "sha256": "5a1b8d3f8809b7e19c40b8c1794a909acd17c3d05d03db36705ae75d98bf4986"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDELatticeBoltzmann.xsd",
+      "bytes": 12086,
+      "sha256": "675448a02f0b29f7983798e0a2113875fa2999d1103b9cc7f35704255555963a"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEmagedge.xsd",
+      "bytes": 28575,
+      "sha256": "a35c5e2857843d9a126147e803d16d37760ba5f2fe9cc63efab5ae2430ed4033"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEmagedgeAdj.xsd",
+      "bytes": 22943,
+      "sha256": "d73c7c3d898ded245ca3be7fdb300fdde116187b118a019f932aeafe7f442f2e"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEmagnetic.xsd",
+      "bytes": 25137,
+      "sha256": "d42144485ad7f3fe0d229677ac5b279c2ec49d1e607c3fe52121a2f298dff66b"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEmechanic.xsd",
+      "bytes": 37283,
+      "sha256": "31db65edfabf308dc8a57f68e41ce5a0752b5653bbbc0068174ded0702f31209"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEsmooth.xsd",
+      "bytes": 18629,
+      "sha256": "faf53f763dd59e1f7fd8863abcf3b3cf250b538afd8652ed6372a69e7fc66eb7"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEsplit.xsd",
+      "bytes": 9904,
+      "sha256": "7151e4d004739165af8286e6830487e8f237b23870a1686f47b335e6fb401c87"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEtest.xsd",
+      "bytes": 8452,
+      "sha256": "ef64dd397422a9e10d0d8e3801c30906f0758bbde8f616247511865177717b9c"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PDEwaterWave.xsd",
+      "bytes": 25065,
+      "sha256": "9646b6122cd02d1bef8b0fb3e9ccb617355fc2fec21e87365692df3b1df1d285"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PostProc.xsd",
+      "bytes": 11573,
+      "sha256": "2d9c1d2c4186fcfa90bd1d07f3d5d73d6862d92500d4972f64ee0cc82250264b"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Preconds.xsd",
+      "bytes": 17790,
+      "sha256": "459939b5f0f0334d50c281551e2d9bf8c15a1c6263668ccc3ac60fb2de5a8ae9"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_PythonKernel.xsd",
+      "bytes": 5786,
+      "sha256": "6590bbaae80cfbde46487df4e99f4658cd90473d17f902adf05d9ef75c6a48c7"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/CFS_Solvers.xsd",
+      "bytes": 98711,
+      "sha256": "37fb4e489d8f7e408249678eb2f217c10282e8b15beaa62c546eccee8e6215f5"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/CFS-Simulation/Schemas/PDEmagneticScalarPotentialAdj.xsd",
+      "bytes": 16590,
+      "sha256": "4344349c88db81e38cbdd3298e9a2ea8543b36af904064747eb8c60303013627"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/config/cfstool.json",
+      "bytes": 1374,
+      "sha256": "0fce2ca547085650c136b040fb14e54bb24f569d97c7e97235bd3edc508fdaab"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/config/cfstool.xml",
+      "bytes": 591,
+      "sha256": "ef1da76ab6b1c735e2a381d65a3af413da024e41e2118820e11523b2af13d6c8"
+    },
+    {
+      "path": "runtime/opencfs/CFS-2026W-Windows/share/xml/config/log.xml",
+      "bytes": 1970,
+      "sha256": "13fdf666b90f79f8b8444e12ac2f2d13cd269be68c14749ac5407b37acdbaf4f"
+    },
+    {
+      "path": "source/CMakeLists.txt",
+      "bytes": 808,
+      "sha256": "f86e8ad891be56a0a96cb51a57405b136a05834202584d78af1e62d04e56eae8"
+    },
+    {
+      "path": "source/consumer/CMakeLists.txt",
+      "bytes": 506,
+      "sha256": "1832ffa1f2eea17435cc18aeecf1224f80cfa585ec31568024fbf8cbd787e2e0"
+    },
+    {
+      "path": "source/consumer/main.cpp",
+      "bytes": 510,
+      "sha256": "1e7a99217d7e96c223d331853bb0ac06d2a91eb60d989a26947ffce519104abb"
+    },
+    {
+      "path": "source/LICENSE",
+      "bytes": 192,
+      "sha256": "f5fd339204688a022c0d87d41edfbeb1702b123bf5c1305f1ed78b1feff3c7d0"
+    },
+    {
+      "path": "source/modules/acoustic-sdk/CMakeLists.txt",
+      "bytes": 643,
+      "sha256": "495d8d8d4cf0dd23eb7fc02af9fc8badc5803f0b318626c35fb6d4ea85875cfa"
+    },
+    {
+      "path": "source/modules/acoustic-sdk/src/main.cpp",
+      "bytes": 3807,
+      "sha256": "a8bdd37c64148d67e2061f30ff37cca4a5fd6b8ef85b5c83f71e71dbb2eb155f"
+    },
+    {
+      "path": "source/modules/acoustic-sdk/src/native.hpp",
+      "bytes": 6864,
+      "sha256": "b9ee3f70fe58dd85a550c9ce70bccf29bacfded2002405ecaa5a483341f90f13"
+    },
+    {
+      "path": "source/modules/acoustic-sdk/src/workflows.hpp",
+      "bytes": 10341,
+      "sha256": "d348effd6043ad4db413c3fb64924eb548c438bd50b9d882b92ed2a9203f863d"
+    },
+    {
+      "path": "source/modules/mems/CMakeLists.txt",
+      "bytes": 1711,
+      "sha256": "96be81134d001a079ee199396f764b0b03792b79425cfcf0a4ecc85acbab89d5"
+    },
+    {
+      "path": "source/modules/mems/include/multipeec/mems_circuit.hpp",
+      "bytes": 681,
+      "sha256": "5d1f7307386949a94941810d4c1da3602edbeddba9020969fad20ad2c951a734"
+    },
+    {
+      "path": "source/modules/mems/include/multipeec/mems_field.hpp",
+      "bytes": 927,
+      "sha256": "08655e1a21a9695a0af294a3a20188d1c9eab33723f520bcfc1c0f01b297c5b7"
+    },
+    {
+      "path": "source/modules/mems/src/circuit_main.cpp",
+      "bytes": 1079,
+      "sha256": "1f71cc13ad598d5b36bad92e82dac3048ffa193dcb67f210a87bd2bdfd3bcc33"
+    },
+    {
+      "path": "source/modules/mems/src/circuit.cpp",
+      "bytes": 21426,
+      "sha256": "2206ac4f2a0862eb0283ef9889a67140661e3cd4d200a2c4a8979b09066b5400"
+    },
+    {
+      "path": "source/modules/mems/src/mems_field_main.cpp",
+      "bytes": 615,
+      "sha256": "f709b26b499293125b5fd411f4133c4461c7f535a0310c0157d49969ac83ce23"
+    },
+    {
+      "path": "source/modules/mems/src/mems_field.cpp",
+      "bytes": 24641,
+      "sha256": "24708b22778046aa95c20dce6e02cfcefa1d070f0343a0ad63a0cdce63c71b70"
+    },
+    {
+      "path": "source/modules/mems/src/mems_mesh.cpp",
+      "bytes": 13140,
+      "sha256": "93da92676a8ceced5d7345d4e1f9be142bd5f1d6c778323b640f30a077b55367"
+    },
+    {
+      "path": "source/modules/mems/src/mesh_check.cpp",
+      "bytes": 9587,
+      "sha256": "d5b230a31edcca12414fead0b0d74552ae25db87eaa9ec9383a660a9209946e0"
+    },
+    {
+      "path": "source/modules/mems/src/native_io.hpp",
+      "bytes": 12041,
+      "sha256": "3b64b67f710aabb9005adbf37e165e3baf5110715ad21af3ba9d17ed98f16c41"
+    },
+    {
+      "path": "source/modules/saw/CMakeLists.txt",
+      "bytes": 3043,
+      "sha256": "ee8bde1bbcf4bc45f2ac5b943a47004248d46575a7fd43ca54d5fff3e2fd19bf"
+    },
+    {
+      "path": "source/modules/saw/include/multipeec/saw_field.hpp",
+      "bytes": 1245,
+      "sha256": "d6c5bcf177da9c5a7662da814b039b1a01ce31d01216f34ccecf8b1119972fd7"
+    },
+    {
+      "path": "source/modules/saw/include/multipeec/saw_identify.hpp",
+      "bytes": 447,
+      "sha256": "c914d18545c3c65fc9ddb55f228b09d4c41062f6672f52a44b1ce2a828b29773"
+    },
+    {
+      "path": "source/modules/saw/include/multipeec/saw.hpp",
+      "bytes": 1257,
+      "sha256": "08c6e987e0a0971d290486c8c15b1f9e9ff2e6666d4442b49e5132979c290812"
+    },
+    {
+      "path": "source/modules/saw/src/case.cpp",
+      "bytes": 5912,
+      "sha256": "d404bdbe1748e08952edda86a20574cee924b4fa0f7ddc63dac937da3bf2201e"
+    },
+    {
+      "path": "source/modules/saw/src/circuit.cpp",
+      "bytes": 10301,
+      "sha256": "0a440e60de42a3f4383185b241647749e849dfa8d8a9868e65bc30df15a385da"
+    },
+    {
+      "path": "source/modules/saw/src/delay_model.cpp",
+      "bytes": 18483,
+      "sha256": "87c88ba1e6570f1ce2a383247f8fa2c464844bb882b22e4d63bd5dd3d32850ca"
+    },
+    {
+      "path": "source/modules/saw/src/field_main.cpp",
+      "bytes": 1922,
+      "sha256": "364d26ca36d3d461f1233b2a30a32c37834e15f2d4170ccac119e7b03fc945a1"
+    },
+    {
+      "path": "source/modules/saw/src/field.cpp",
+      "bytes": 37724,
+      "sha256": "75a6a6238b8d1f1cab41f44a187c20491478b0c7baaa826382c40bec811aca0a"
+    },
+    {
+      "path": "source/modules/saw/src/identify_main.cpp",
+      "bytes": 619,
+      "sha256": "28e2f0c16596a5442bd3f380305e9e1d2541cf9854c615a818863385a045a74c"
+    },
+    {
+      "path": "source/modules/saw/src/identify.cpp",
+      "bytes": 24155,
+      "sha256": "4925b17773ef62ecfd72f0d038ccc957cd97d57f1c5e254e472f0fadb0cd348d"
+    },
+    {
+      "path": "source/modules/saw/src/main.cpp",
+      "bytes": 836,
+      "sha256": "440672e4ccd6d550b2c370a4a7eb7f29e36753532356738436df47538e176881"
+    },
+    {
+      "path": "source/modules/saw/src/mesh.cpp",
+      "bytes": 8850,
+      "sha256": "672879f866da440765f495cf621f68145322f58cfda160ab4b7637c4c21c51ce"
+    },
+    {
+      "path": "source/modules/saw/src/propagation_main.cpp",
+      "bytes": 12657,
+      "sha256": "7148f22331b698cfe7d43dd701b446f197af659770c26129efe04561dd4d5001"
+    },
+    {
+      "path": "source/modules/saw/tests/compare_field_spice.cpp",
+      "bytes": 6249,
+      "sha256": "cac389ed016027de9cb6fe1b9f6b9c891798700ee15087c68f99722baecfb0df"
+    },
+    {
+      "path": "source/modules/saw/tests/verify_continuum.cpp",
+      "bytes": 6647,
+      "sha256": "4e699000bda5ccdbda6f20fb1bb8c81b313c70c75d8842417dea56a73971c3c3"
+    },
+    {
+      "path": "source/modules/saw/tests/verify_sweep.cpp",
+      "bytes": 11940,
+      "sha256": "11d926c6d4aaea11700f8a223483fce73ccdd56e1fb681af05c91b599fa427c0"
+    },
+    {
+      "path": "source/third_party/optical-fem-mesh-modules-20260915/include/optical_fem/geometry/conformal_mesh.hpp",
+      "bytes": 1081,
+      "sha256": "ada122cc586b9d8ac13c37e81e875d0245cd5e6c5fb6866d9276949306cbef47"
+    },
+    {
+      "path": "source/third_party/optical-fem-mesh-modules-20260915/src/geometry/conformal_mesh.cpp",
+      "bytes": 21693,
+      "sha256": "94b68edbcce29e7144a513ab72f89d8ef711ab95087f215c3aaf8d7151cf8d43"
+    },
+    {
+      "path": "source/third_party/picojson-1.3.0/picojson.h",
+      "bytes": 26102,
+      "sha256": "5ddf7276d04926da7be243e7af49258e78cc27278ee9097ba45b942c7a6b5f9d"
+    }
+  ]
+}

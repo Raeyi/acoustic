@@ -1,0 +1,14 @@
+{
+  "coarse_csv": "output\/mems-sensor-validation-20261126\/field-r15-v2\/field.csv",
+  "coarse_points": 31,
+  "error": "Frequency grid mismatch: different row counts",
+  "fine_csv": "output\/mems-sensor-validation-20261126\/thin-film\/field-v2\/field.csv",
+  "fine_points": 41,
+  "metric": "For each observable: max_f |coarse(f)-fine(f)| divided by max_f |fine(f)| on the same grid.",
+  "passed": false,
+  "relative_limit": 0.050000000000000003,
+  "schema": "multipeec-mems-mesh-check-v1",
+  "simulation": "examples\/case-library\/mems-pmut-sensor\/simulation.json",
+  "status": "input_or_execution_error"
+}
+

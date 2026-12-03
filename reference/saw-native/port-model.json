@@ -1,0 +1,9 @@
+{
+  "control": "clamped\/field_y.csv; piezoelectric tensor zeroed",
+  "file": "wide\/field_y.csv",
+  "ordering": "Y11 Y12 Y21 Y22, real\/imag; currents into device",
+  "schema": "saw-differential-Y-v1",
+  "surface": "surface.csv",
+  "unit": "S"
+}
+

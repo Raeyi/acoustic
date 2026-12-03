@@ -1,0 +1,300 @@
+{
+  "scope": "Offline comparison of independently executed native C++/openCFS sweeps. Numeric input and source-file hashes retained. No reference measurement entered identification or material selection.",
+  "sources": {
+    "r15": {
+      "field": {
+        "path": "field-r15-v2/field.csv",
+        "sha256": "0105f6c5a1727282aed328a87f71adcd0ec4bae6b299d31394988ebb07a8361a"
+      },
+      "execution": {
+        "path": "field-r15-v2/execution.json",
+        "sha256": "83baef5caa224605418f50d11593f2d304ec68fbcc144de70f713ce9169c599d"
+      },
+      "ledger": {
+        "path": "field-r15-v2/frequency_ledger.csv",
+        "sha256": "26d242fa2cd685d7e1a5f9a8d267d8643d35fbda8752b30262ffa1d0a2fe4f6b"
+      },
+      "gmsh_nodes": 5875,
+      "gmsh_elements_all_dimensions": 12043,
+      "points": 31,
+      "four_native_openCFS_wall_seconds_sum": 54.1775097,
+      "four_native_openCFS_cpu_seconds_sum": 53.890625,
+      "largest_single_process_peak_rss_bytes": 200781824,
+      "largest_single_process_peak_commit_bytes": 243113984,
+      "solver_threads_per_rhs": 1,
+      "time_scope": "Cumulative direct openCFS wall time for four successive sweeps within this run. Concurrent independent validation jobs may affect wall time. Excludes mesher, C++ mesh extrusion, I/O postprocessing and SPICE.",
+      "electrode_area_m2": 7.853981633974483e-07,
+      "open_circuit_closure_relative": 1.202410543898175e-05
+    },
+    "r2": {
+      "field": {
+        "path": "field-r2-v2/field.csv",
+        "sha256": "0eecc42ed96f3be900e4e3f0ebf745d70d7d8cdbe875fcdf15c2bb97b09c67a8"
+      },
+      "execution": {
+        "path": "field-r2-v2/execution.json",
+        "sha256": "e51f39c763ff3f5324e2429848d783b888514e28dd55966dee7839756c607002"
+      },
+      "ledger": {
+        "path": "field-r2-v2/frequency_ledger.csv",
+        "sha256": "26d242fa2cd685d7e1a5f9a8d267d8643d35fbda8752b30262ffa1d0a2fe4f6b"
+      },
+      "gmsh_nodes": 10005,
+      "gmsh_elements_all_dimensions": 20400,
+      "points": 31,
+      "four_native_openCFS_wall_seconds_sum": 97.91462279999999,
+      "four_native_openCFS_cpu_seconds_sum": 97.3125,
+      "largest_single_process_peak_rss_bytes": 323325952,
+      "largest_single_process_peak_commit_bytes": 384237568,
+      "solver_threads_per_rhs": 1,
+      "time_scope": "Cumulative direct openCFS wall time for four successive sweeps within this run. Concurrent independent validation jobs may affect wall time. Excludes mesher, C++ mesh extrusion, I/O postprocessing and SPICE.",
+      "electrode_area_m2": 7.853981633974483e-07,
+      "open_circuit_closure_relative": 3.927876663899015e-05
+    },
+    "peak": {
+      "field": {
+        "path": "case-audit/cpp-peak-r2-v2/field.csv",
+        "sha256": "d60b2d7c20203fef19fe841c301387e922838cd959d9ef22bd9079081526f9db"
+      },
+      "execution": {
+        "path": "case-audit/cpp-peak-r2-v2/execution.json",
+        "sha256": "23d16f766ef23045ba1eecedd7008672ccecff029b175e7b5a9408699065b54e"
+      },
+      "ledger": {
+        "path": "case-audit/cpp-peak-r2-v2/frequency_ledger.csv",
+        "sha256": "f06f55cb9c77f54b1950b462c2acae3163b841fda14796a47ce1d007729ecb6f"
+      },
+      "gmsh_nodes": 10005,
+      "gmsh_elements_all_dimensions": 20400,
+      "points": 21,
+      "four_native_openCFS_wall_seconds_sum": 71.1038157,
+      "four_native_openCFS_cpu_seconds_sum": 70.703125,
+      "largest_single_process_peak_rss_bytes": 321372160,
+      "largest_single_process_peak_commit_bytes": 382451712,
+      "solver_threads_per_rhs": 1,
+      "time_scope": "Cumulative direct openCFS wall time for four successive sweeps within this run. Concurrent independent validation jobs may affect wall time. Excludes mesher, C++ mesh extrusion, I/O postprocessing and SPICE.",
+      "electrode_area_m2": 7.853981633974483e-07,
+      "open_circuit_closure_relative": 3.5745288224573044e-05
+    },
+    "paper_frequency": {
+      "field": {
+        "path": "case-audit/cpp-paper-r2-v2/field.csv",
+        "sha256": "882edae830ec454958e8a3db23aecc4d0aa58cbfccd14483a702c745f8fb8f34"
+      },
+      "execution": {
+        "path": "case-audit/cpp-paper-r2-v2/execution.json",
+        "sha256": "ccaaba859cc65a5689b543ff8db87ca3efc8c5f05fb17c7453faa8658fa00960"
+      },
+      "ledger": {
+        "path": "case-audit/cpp-paper-r2-v2/frequency_ledger.csv",
+        "sha256": "40b6f4aa2910c65bdf607e71f75e08ca8439b999cf47c8103715d41ee4d259cd"
+      },
+      "gmsh_nodes": 10005,
+      "gmsh_elements_all_dimensions": 20400,
+      "points": 1,
+      "four_native_openCFS_wall_seconds_sum": 13.8023561,
+      "four_native_openCFS_cpu_seconds_sum": 13.625,
+      "largest_single_process_peak_rss_bytes": 317325312,
+      "largest_single_process_peak_commit_bytes": 377872384,
+      "solver_threads_per_rhs": 1,
+      "time_scope": "Cumulative direct openCFS wall time for four successive sweeps within this run. Concurrent independent validation jobs may affect wall time. Excludes mesher, C++ mesh extrusion, I/O postprocessing and SPICE.",
+      "electrode_area_m2": 7.853981633974483e-07,
+      "open_circuit_closure_relative": 3.9691772779494815e-07
+    },
+    "second_case": {
+      "field": {
+        "path": "thin-film/field-v2/field.csv",
+        "sha256": "1521aba6c553c39a68ab893679c25a06d03243433fbf4e22e665dd3e6e924a85"
+      },
+      "execution": {
+        "path": "thin-film/field-v2/execution.json",
+        "sha256": "80257842862da0124012c0812727508d6bb1b3bd5f80fd2629fbfb12811f945e"
+      },
+      "ledger": {
+        "path": "thin-film/field-v2/frequency_ledger.csv",
+        "sha256": "7eee323173d117698bbfa9f3197cf45816a70c591ca3d138785712f2b813bf1a"
+      },
+      "gmsh_nodes": 2697,
+      "gmsh_elements_all_dimensions": 5590,
+      "points": 41,
+      "four_native_openCFS_wall_seconds_sum": 31.1348116,
+      "four_native_openCFS_cpu_seconds_sum": 30.828125,
+      "largest_single_process_peak_rss_bytes": 107274240,
+      "largest_single_process_peak_commit_bytes": 134860800,
+      "solver_threads_per_rhs": 1,
+      "time_scope": "Cumulative direct openCFS wall time for four successive sweeps within this run. Concurrent independent validation jobs may affect wall time. Excludes mesher, C++ mesh extrusion, I/O postprocessing and SPICE.",
+      "electrode_area_m2": 3.8484510006474966e-07,
+      "open_circuit_closure_relative": 1.1732692934779367e-05
+    },
+    "second_case_refined": {
+      "field": {
+        "path": "thin-film/refined/field/field.csv",
+        "sha256": "10b2151ff3d466fe371bf36de77007e382c5deb0a7578a1c5b958b27a9bfbd6c"
+      },
+      "execution": {
+        "path": "thin-film/refined/field/execution.json",
+        "sha256": "16d9b0014d550b764386854b3aedc45f9b7a8da181e6e248990fdd3d1e0cb633"
+      },
+      "ledger": {
+        "path": "thin-film/refined/field/frequency_ledger.csv",
+        "sha256": "7eee323173d117698bbfa9f3197cf45816a70c591ca3d138785712f2b813bf1a"
+      },
+      "gmsh_nodes": 5865,
+      "gmsh_elements_all_dimensions": 12023,
+      "points": 41,
+      "four_native_openCFS_wall_seconds_sum": 69.305619,
+      "four_native_openCFS_cpu_seconds_sum": 68.71875,
+      "largest_single_process_peak_rss_bytes": 201895936,
+      "largest_single_process_peak_commit_bytes": 244199424,
+      "solver_threads_per_rhs": 1,
+      "time_scope": "Cumulative direct openCFS wall time for four successive sweeps within this run. Concurrent independent validation jobs may affect wall time. Excludes mesher, C++ mesh extrusion, I/O postprocessing and SPICE.",
+      "electrode_area_m2": 3.8484510006474966e-07,
+      "open_circuit_closure_relative": 2.3906927860727326e-05
+    },
+    "second_case_r2": {
+      "field": {
+        "path": "thin-film/refined-r2/field/field.csv",
+        "sha256": "0e69d6a17dd6b1e98cabcef1a332b41a49f796ce8cc411fc7d0b2a3814ecb690"
+      },
+      "execution": {
+        "path": "thin-film/refined-r2/field/execution.json",
+        "sha256": "4403916b0fe24e428cd6ce2cdb0b6b40ae8b6052c0b428bb083db0038ce00e93"
+      },
+      "ledger": {
+        "path": "thin-film/refined-r2/field/frequency_ledger.csv",
+        "sha256": "7eee323173d117698bbfa9f3197cf45816a70c591ca3d138785712f2b813bf1a"
+      },
+      "gmsh_nodes": 10069,
+      "gmsh_elements_all_dimensions": 20528,
+      "points": 41,
+      "four_native_openCFS_wall_seconds_sum": 124.0540965,
+      "four_native_openCFS_cpu_seconds_sum": 123.53125,
+      "largest_single_process_peak_rss_bytes": 323088384,
+      "largest_single_process_peak_commit_bytes": 384094208,
+      "solver_threads_per_rhs": 1,
+      "time_scope": "Cumulative direct openCFS wall time for four successive sweeps within this run. Concurrent independent validation jobs may affect wall time. Excludes mesher, C++ mesh extrusion, I/O postprocessing and SPICE.",
+      "electrode_area_m2": 3.8484510006474966e-07,
+      "open_circuit_closure_relative": 2.4419925435640454e-05
+    }
+  },
+  "mesh_convergence": {
+    "threshold": 0.05,
+    "metric": "For each response max_f |coarse(f)-fine(f)| / max_f |fine(f)| over all matched samples. Quantities are complex RMS phasors. Groups with different units are evaluated separately. Only the first three are prespecified gated quantities.",
+    "r715_ref_1p5_vs_2": {
+      "z_ohm": 0.0063948356998108444,
+      "tx_pressure_Pa_per_V": 0.022289685596139523,
+      "voc_V_per_Pa": 0.017564719272750412,
+      "i_sc_A_per_Pa": 0.022273220362641902,
+      "tx_center_m_per_V": 0.022236904496890073
+    },
+    "r600_ref_1_vs_1p5": {
+      "z_ohm": 0.019645547386830428,
+      "tx_pressure_Pa_per_V": 0.04836566795787709,
+      "voc_V_per_Pa": 0.05376762238184052,
+      "i_sc_A_per_Pa": 0.04832042143679137,
+      "tx_center_m_per_V": 0.04836133758546124
+    },
+    "r600_ref_1p5_vs_2": {
+      "z_ohm": 0.008822901792488597,
+      "tx_pressure_Pa_per_V": 0.02114747813389133,
+      "voc_V_per_Pa": 0.024178142979265134,
+      "i_sc_A_per_Pa": 0.02114023670824854,
+      "tx_center_m_per_V": 0.021070101999711956
+    },
+    "r715_ref_1p5_vs_2_gates": {
+      "z_ohm": "pass",
+      "tx_pressure_Pa_per_V": "pass",
+      "voc_V_per_Pa": "pass"
+    },
+    "r600_ref_1_vs_1p5_gates": {
+      "z_ohm": "pass",
+      "tx_pressure_Pa_per_V": "pass",
+      "voc_V_per_Pa": "fail"
+    },
+    "r600_ref_1p5_vs_2_gates": {
+      "z_ohm": "pass",
+      "tx_pressure_Pa_per_V": "pass",
+      "voc_V_per_Pa": "pass"
+    },
+    "passes_prespecified_r715": true
+  },
+  "r715_refined_peak_sweep": {
+    "grid_hz": [
+      46000,
+      47000,
+      50
+    ],
+    "peaks": {
+      "tx_center_m_per_V": {
+        "sample_frequency_hz": 46500.0,
+        "peak_magnitude": 4.322968945311124e-06
+      },
+      "voc_V_per_Pa": {
+        "sample_frequency_hz": 46650.0,
+        "peak_magnitude": 0.0377394248172726
+      },
+      "tx_pressure_Pa_per_V": {
+        "sample_frequency_hz": 46500.0,
+        "peak_magnitude": 3.6952858058829623
+      }
+    },
+    "tx_center_half_power_frequency_hz": [
+      46316.43630587682,
+      46683.673729285656
+    ],
+    "estimated_tx_center_Q": 126.62108226435546,
+    "Q_method": "Linear interpolation of the two |w_center|=sample peak/sqrt(2) crossings. The 50 Hz FD grid sets the frequency resolution."
+  },
+  "r715_at_paper_frequency": {
+    "frequency_hz": 78130.0,
+    "magnitude": {
+      "z_ohm": 17981.670268852697,
+      "tx_pressure_Pa_per_V": 0.04136587712905104,
+      "voc_V_per_Pa": 0.00015423543296992976,
+      "i_sc_A_per_Pa": 8.57737306251921e-09,
+      "tx_center_m_per_V": 2.286748410809962e-08
+    },
+    "loaded_sensitivity_V_per_Pa": 0.00014170096522301897,
+    "load": {
+      "resistance_ohm": 1000000,
+      "capacitance_F": 1e-11,
+      "provenance": "Illustrative receiver input admittance. The loading of the Yao et al. measurement is unknown."
+    },
+    "pressure_reference": "Normally incident free-field amplitude referenced before reflection. The model applies 2 Pa RMS blocked pressure per 1 Pa incident and solves radiative backaction in the front fluid. The rear is free.",
+    "literature_source": "https://doi.org/10.3390/mi15111377",
+    "reference_kind": "published scalar for T-PMUT; text sections 5.1-5.3 and Fig. 9(d). Device electrical load, gain and amplitude convention were not established.",
+    "measured_reference": {
+      "scope": "Descriptive comparison only: nominal fully clamped T-PMUT, zero prescribed residual stress. No fit of material or geometric parameters to the device measurements.",
+      "measured_ldv_peak_hz": 78130,
+      "measured_ldv_Q": 69.7,
+      "measured_static_capacitance_F": 9.406e-11,
+      "measured_rx_V_per_Pa": 0.0086,
+      "rx_measurement": "96 dB SPL at about 50 mm, tested at the device LDV peak. Probe load, preamplification and voltage amplitude convention unreported."
+    }
+  },
+  "r600_synthetic": {
+    "origin": "Synthetic design; there is no fabricated device or measured sensitivity for this geometry.",
+    "pressure_convention": "External applied front pressure amplitude, with a free rear surface; positive pressure gives traction toward -z.",
+    "normalized_peaks": {
+      "tx_center_m_per_V": {
+        "sample_frequency_hz": 61200.0,
+        "peak_magnitude": 1.9217009079161578e-06
+      },
+      "voc_V_per_Pa": {
+        "sample_frequency_hz": 61200.0,
+        "peak_magnitude": 0.013697435457678918
+      },
+      "tx_pressure_Pa_per_V": {
+        "sample_frequency_hz": 61200.0,
+        "peak_magnitude": 3.878237226568068
+      }
+    },
+    "dry_single_term_reference_hz": 62435.36406925411,
+    "load": {
+      "resistance_ohm": 500000.0,
+      "capacitance_F": 2.7e-11,
+      "provenance": "Specified example front-end load for this design."
+    },
+    "source_materials": "https://doi.org/10.3390/mi14051065"
+  }
+}

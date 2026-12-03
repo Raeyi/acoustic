@@ -1,0 +1,103 @@
+{
+  "schema": "multipeec-pmut-simulation-v1",
+  "profile": "pmut_t715_air_v1",
+  "units": "SI",
+  "geometry": "geometry.geo",
+  "materials": "materials.json",
+  "observation": {
+    "position_r_z_m": [
+      0,
+      0.01
+    ],
+    "reference": "top of membrane at z=0; values in RMS phasors; TX field in air"
+  },
+  "excitation": {
+    "tx_voltage_rms_V": 1.0,
+    "rx_incident_pressure_rms_Pa": 1.0,
+    "rx_incident_direction": "-z, normal incidence",
+    "rx_reference": "forward travelling incident pressure before rigid-baffle reflection",
+    "rx_electrical": "ideal equipotential floating terminal, net free charge zero or equivalent linear superposition",
+    "electrical_reference": "bottom electrode 0 V, current into top electrode",
+    "phasor": "exp(+j omega t)"
+  },
+  "boundaries": {
+    "Clamp": "outer edge of all solid layers fixed; surrogate for substrate",
+    "Baffle": "infinite rigid front plane approximation",
+    "MembraneBare,TopElectrode": "bidirectional normal traction and velocity coupling",
+    "Underside": "free rear surface, rear cavity acoustically unloaded",
+    "AxisSolid,AxisAir": "axisymmetric",
+    "Outer": "outgoing acoustic radiation boundary",
+    "BottomElectrode": "ground"
+  },
+  "reference_provenance": "Yao et al. (2024), doi:10.3390/mi15111377, Table 1, Figs 7/8(c)/9(d), Secs 5.1-5.3. Experimental records external to solver inputs.",
+  "mesh": {
+    "refinement": 1.5
+  },
+  "case_id": "mems-pmut-sensor",
+  "sensor_sweep_hz": {
+    "start": 40000,
+    "stop": 52000,
+    "step": 400
+  },
+  "readout": {
+    "resistance_ohm": 1000000,
+    "capacitance_F": 1e-11,
+    "provenance": "Illustrative receiver input admittance. The loading of the Yao et al. measurement is unknown."
+  },
+  "assumptions": [
+    "No matching of layer properties, radius, loss or residual stress to target curves.",
+    "Residual stress set to zero; package, interconnects, contact resistance and finite rear cavity acoustic environment unknown.",
+    "Mechanical properties of deposited electrode films and exact bottom-metal lateral span unknown; bottom electrode assumed full-radius.",
+    "No Q, permittivity or material parameters derived from target impedance or acoustic measurements.",
+    "Front normal loading is a baffled plane wave. Incident pressure is specified before reflection. Both horizontal front faces see -2 Pa RMS external blocked normal traction per 1 Pa RMS incident; scattered radiation also loads the membrane. Rear pressure is zero."
+  ],
+  "reference_data": {
+    "scope": "Descriptive comparison only: nominal fully clamped T-PMUT, zero prescribed residual stress. No fit of material or geometric parameters to the device measurements.",
+    "measured_ldv_peak_hz": 78130,
+    "measured_ldv_Q": 69.7,
+    "measured_static_capacitance_F": 9.406e-11,
+    "measured_rx_V_per_Pa": 0.0086,
+    "rx_measurement": "96 dB SPL at about 50 mm, tested at the device LDV peak. Probe load, preamplification and voltage amplitude convention unreported."
+  },
+  "limits": {
+    "memory_GiB": 32
+  },
+  "mems_field": {
+    "geometry_type": "axisymmetric_layered_diaphragm",
+    "solid_outer": "clamped",
+    "rear_load": "free",
+    "outer_acoustic": "first_order_absorbing",
+    "incidence": "normal_rigid_baffle",
+    "polynomial_order": 2,
+    "calibration_charge_C": 1e-10,
+    "physical_groups": {
+      "SupportLayer": "Si",
+      "InsulatorLayer": "SiO2",
+      "PiezoLayer": "ScAlN",
+      "FrontFluid": "Air",
+      "TopElectrode": "TopElectrode",
+      "BottomElectrode": "BottomElectrode",
+      "MembraneBare": "MembraneBare",
+      "Clamp": "Clamp",
+      "AxisSolid": "AxisSolid",
+      "Outer": "Outer",
+      "Underside": "Underside",
+      "Baffle": "Baffle",
+      "AxisAir": "AxisAir",
+      "CenterProbe": "CenterProbe",
+      "PressureProbe": "PressureProbe"
+    },
+    "material_keys": {
+      "substrate": "Si",
+      "insulator": "SiO2",
+      "piezo": "ScAlN",
+      "top_metal": "Au",
+      "bottom_metal": "Mo"
+    },
+    "closure_relative_limit": 0.005
+  },
+  "validation": {
+    "mesh_convergence_relative_limit": 0.05,
+    "mesh_convergence_rule": "On matched frequency samples and individually per observable, maximum absolute complex coarse/fine difference divided by maximum fine reference magnitude; compare impedance, transmit pressure, and open-circuit sensitivity. Predefined in the T-PMUT case. An independent example reference only; published device limits remain unknown."
+  }
+}

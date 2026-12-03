@@ -1,0 +1,132 @@
+{
+  "schema": "multipeec-pmut-materials-v1",
+  "units": "SI",
+  "axes": "polarization along plate normal +z; material vectors x,y,z; Voigt xx yy zz yz xz xy, engineering shear",
+  "solids": {
+    "SiO2": {
+      "density_kg_m3": 2200,
+      "young_pa": 70000000000.0,
+      "poisson_ratio": 0.17,
+      "provenance": "Assumed nominal isotropic SiO2. Device-specific film not reported."
+    },
+    "Si": {
+      "density_kg_m3": 2329,
+      "young_pa": 169000000000.0,
+      "poisson_ratio": 0.28,
+      "provenance": "Nominal isotropic in-plane approximation for silicon, crystal cut and elastic biaxial modulus of the fabricated wafer not established."
+    },
+    "ScAlN": {
+      "density_kg_m3": 3560,
+      "c_E_pa": [
+        [
+          328000000000.0,
+          149000000000.0,
+          111000000000.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          149000000000.0,
+          328000000000.0,
+          111000000000.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          111000000000.0,
+          111000000000.0,
+          311000000000.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          100000000000.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          100000000000.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          89500000000.0
+        ]
+      ],
+      "e_C_m2": [
+        [
+          0,
+          0,
+          0,
+          0,
+          -0.38,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -0.38,
+          0,
+          0
+        ],
+        [
+          -0.69,
+          -0.69,
+          1.86,
+          0,
+          0,
+          0
+        ]
+      ],
+      "epsilon_S_relative": [
+        12.197617927628606,
+        12.197617927628606,
+        14.908199689323853
+      ],
+      "mechanical_loss_factor": 0.004,
+      "dielectric_loss_tangent": 0.002,
+      "provenance": "Surrogate, not a measurement of Yao specimen. Elastic, piezoelectric and dielectric constants from Temperature Performance Study of SAW Sensors Based on AlN and AlScN, Table 2, https://doi.org/10.3390/mi14051065 ; c66=(c11-c12)/2; listed permittivities in 1e-11 F/m treated as clamped for this model. Density follows the independently reported 20% composition PMUT in https://doi.org/10.3390/app15052428 Table 3. Table 2 loss factors used as nominal proxies only."
+    }
+  },
+  "electrodes": {
+    "Au": {
+      "density_kg_m3": 19300,
+      "thickness_m": 2e-07,
+      "young_pa": 78000000000.0,
+      "poisson_ratio": 0.44,
+      "provenance": "Yao Table 1 thickness; nominal bulk density/elasticity, thin-film values unknown.",
+      "surface": "TopElectrode"
+    },
+    "Mo": {
+      "density_kg_m3": 10200,
+      "thickness_m": 2e-07,
+      "young_pa": 329000000000.0,
+      "poisson_ratio": 0.31,
+      "provenance": "Yao Table 1 thickness; nominal bulk density/elasticity, thin-film values unknown.",
+      "surface": "BottomElectrode"
+    }
+  },
+  "fluid": {
+    "density_kg_m3": 1.183,
+    "sound_speed_m_s": 345.5,
+    "temperature_C": 23.0,
+    "relative_humidity": 0.78,
+    "reference_pressure_Pa": 101325,
+    "provenance": "Density and speed are nominal room-air approximations. Temperature and relative humidity from measured TX conditions Sec 5.3. Lossless acoustic wave propagation is assumed."
+  }
+}

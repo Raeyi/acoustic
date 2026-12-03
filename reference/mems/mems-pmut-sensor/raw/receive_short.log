@@ -1,0 +1,113 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+
+ASCII raw file "C:\Users\DELL\Documents\ChatGPT\Multi-PEEC\output\mems-sensor-validation-20261126\release-mems-pmut-sensor\03-fit\raw\receive_short.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+No. of Data Columns : 2  
+
+No. of Data Rows : 1
+
+Total analysis time (seconds) = 0.0022335
+
+Total elapsed time (seconds) = 0.012 
+
+Total DRAM available = 65181.902 MB.
+DRAM currently available = 47948.066 MB.
+Maximum ngspice program size =   11.289 MB.
+Current ngspice program size =   11.289 MB.
+

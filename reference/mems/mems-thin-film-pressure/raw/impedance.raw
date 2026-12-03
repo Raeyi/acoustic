@@ -1,0 +1,533 @@
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		7.000000000000000e+04,0.000000000000000e+00
+	-1.128801697900464e-08,-4.937669417957976e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.960000000000000e+04,0.000000000000000e+00
+	-1.146996458943764e-08,-4.906563597306398e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.920000000000000e+04,0.000000000000000e+00
+	-1.167855073569591e-08,-4.875209916876220e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.880000000000000e+04,0.000000000000000e+00
+	-1.191930893001020e-08,-4.843570386106513e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.840000000000000e+04,0.000000000000000e+00
+	-1.219929521816980e-08,-4.811598843337201e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.800000000000000e+04,0.000000000000000e+00
+	-1.252762118824865e-08,-4.779238638313971e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.760000000000000e+04,0.000000000000000e+00
+	-1.291621831834725e-08,-4.746419480245519e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.720000000000000e+04,0.000000000000000e+00
+	-1.338095599265041e-08,-4.713053079399606e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.680000000000000e+04,0.000000000000000e+00
+	-1.394331339391127e-08,-4.679027008359126e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.640000000000000e+04,0.000000000000000e+00
+	-1.463294258418623e-08,-4.644195875443843e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.600000000000000e+04,0.000000000000000e+00
+	-1.549170996090000e-08,-4.608368334849252e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.560000000000000e+04,0.000000000000000e+00
+	-1.658027690817623e-08,-4.571287458374018e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.520000000000000e+04,0.000000000000000e+00
+	-1.798921941211863e-08,-4.532600166383100e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.480000000000000e+04,0.000000000000000e+00
+	-1.985864676445436e-08,-4.491807929164024e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.440000000000000e+04,0.000000000000000e+00
+	-2.241462767495736e-08,-4.448183961069402e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.400000000000000e+04,0.000000000000000e+00
+	-2.604109370747170e-08,-4.400627299937104e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.360000000000000e+04,0.000000000000000e+00
+	-3.143281032539029e-08,-4.347390550338542e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.320000000000000e+04,0.000000000000000e+00
+	-3.995279650936296e-08,-4.285535867758107e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.280000000000000e+04,0.000000000000000e+00
+	-5.457466764084690e-08,-4.209755102833645e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.240000000000000e+04,0.000000000000000e+00
+	-8.280243447686411e-08,-4.109562235814226e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.200000000000000e+04,0.000000000000000e+00
+	-1.480000642796601e-07,-3.962139037745875e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.160000000000000e+04,0.000000000000000e+00
+	-3.496897916079449e-07,-3.720302261981351e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.120000000000000e+04,0.000000000000000e+00
+	-1.217798273681894e-06,-3.609995129656939e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.080000000000000e+04,0.000000000000000e+00
+	-1.096400124186187e-06,-5.145106669073597e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.040000000000000e+04,0.000000000000000e+00
+	-3.161554780482797e-07,-4.961105340042802e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		6.000000000000000e+04,0.000000000000000e+00
+	-1.360238993383505e-07,-4.726755166258493e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.960000000000000e+04,0.000000000000000e+00
+	-7.656482186227828e-08,-4.583774698254925e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.920000000000000e+04,0.000000000000000e+00
+	-5.055713729089339e-08,-4.485821812145126e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.880000000000000e+04,0.000000000000000e+00
+	-3.702963984776846e-08,-4.411276679141722e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.840000000000000e+04,0.000000000000000e+00
+	-2.914146786366977e-08,-4.350164896473097e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.800000000000000e+04,0.000000000000000e+00
+	-2.415593447792219e-08,-4.297406251244869e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.760000000000000e+04,0.000000000000000e+00
+	-2.081125378412585e-08,-4.250174031282173e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.720000000000000e+04,0.000000000000000e+00
+	-1.846196779636461e-08,-4.206779619479598e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.680000000000000e+04,0.000000000000000e+00
+	-1.675066847293172e-08,-4.166155320193254e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.640000000000000e+04,0.000000000000000e+00
+	-1.546670313594108e-08,-4.127594257292126e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.600000000000000e+04,0.000000000000000e+00
+	-1.447949308503244e-08,-4.090610382811597e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.560000000000000e+04,0.000000000000000e+00
+	-1.370465724444950e-08,-4.054858753464077e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.520000000000000e+04,0.000000000000000e+00
+	-1.308573089325833e-08,-4.020087923556881e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.480000000000000e+04,0.000000000000000e+00
+	-1.258379057569458e-08,-3.986110348261054e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.440000000000000e+04,0.000000000000000e+00
+	-1.217130920724595e-08,-3.952783336973726e-06
+Title: pmut impedance -- run ngspice -b -r impedance.raw impedance.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vdrive)	current
+Values:
+0		5.400000000000000e+04,0.000000000000000e+00
+	-1.182838078661289e-08,-3.919996423670167e-06

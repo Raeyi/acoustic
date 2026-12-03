@@ -1,0 +1,117 @@
+{
+  "background_C_F_row_major": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "background_G_S_row_major": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "exported_terms": 8,
+  "frequency_reference_hz": 32000000,
+  "inner_validation": [
+    {
+      "atom_budget": 4,
+      "inner_validation_scaled_rms": 0.23489263099774957
+    },
+    {
+      "atom_budget": 8,
+      "inner_validation_scaled_rms": 0.054679438345001531
+    },
+    {
+      "atom_budget": 16,
+      "inner_validation_scaled_rms": 0.13084990870742966
+    },
+    {
+      "atom_budget": 24,
+      "inner_validation_scaled_rms": 0.14313625978414646
+    },
+    {
+      "atom_budget": 32,
+      "inner_validation_scaled_rms": 0.17641930513026896
+    },
+    {
+      "atom_budget": 48,
+      "inner_validation_scaled_rms": 0.33062723378849773
+    },
+    {
+      "atom_budget": 64,
+      "inner_validation_scaled_rms": 0.22237191263413467
+    }
+  ],
+  "load_ohm": 82,
+  "model_type": "reciprocal_passive_rank_one_Foster",
+  "selected_atom_budget": 8,
+  "source_ohm": 31,
+  "terms": [
+    {
+      "a1": 1,
+      "a2": 0,
+      "f0_hz": 38918400,
+      "halfwidth_hz": 288000,
+      "peak_conductance_S": 0.017021274675607042,
+      "type": "series_RLC"
+    },
+    {
+      "a1": 0,
+      "a2": 1,
+      "f0_hz": 38918400,
+      "halfwidth_hz": 288000,
+      "peak_conductance_S": 0.016184391356835127,
+      "type": "series_RLC"
+    },
+    {
+      "a1": 0.98078528040323043,
+      "a2": 0.19509032201612825,
+      "f0_hz": 26306666.666666668,
+      "halfwidth_hz": 288000,
+      "peak_conductance_S": 0.00064684222812465915,
+      "type": "series_RLC"
+    },
+    {
+      "a1": 0.19509032201612833,
+      "a2": 0.98078528040323043,
+      "f0_hz": 31694000,
+      "halfwidth_hz": 288000,
+      "peak_conductance_S": 6.8671946628335808e-06,
+      "type": "series_RLC"
+    },
+    {
+      "a1": 1,
+      "a2": 0,
+      "f0_hz": 31928000,
+      "halfwidth_hz": 288000,
+      "peak_conductance_S": 2.8045930635989526e-05,
+      "type": "series_RLC"
+    },
+    {
+      "a1": 0,
+      "a2": 1,
+      "f0_hz": 31982000,
+      "halfwidth_hz": 288000,
+      "peak_conductance_S": 2.8358893005135322e-05,
+      "type": "series_RLC"
+    },
+    {
+      "a1": -0.19509032201612819,
+      "a2": 0.98078528040323043,
+      "f0_hz": 32396000,
+      "halfwidth_hz": 108000,
+      "peak_conductance_S": 5.5687738145906751e-06,
+      "type": "series_RLC"
+    },
+    {
+      "a1": 1,
+      "a2": 0,
+      "f0_hz": 32288000,
+      "halfwidth_hz": 108000,
+      "peak_conductance_S": 7.1374154202335389e-06,
+      "type": "series_RLC"
+    }
+  ]
+}
+

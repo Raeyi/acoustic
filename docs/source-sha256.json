@@ -1,0 +1,192 @@
+[
+  {
+    "path": "CMakeLists.txt",
+    "bytes": 808,
+    "sha256": "f86e8ad891be56a0a96cb51a57405b136a05834202584d78af1e62d04e56eae8"
+  },
+  {
+    "path": "consumer/CMakeLists.txt",
+    "bytes": 506,
+    "sha256": "1832ffa1f2eea17435cc18aeecf1224f80cfa585ec31568024fbf8cbd787e2e0"
+  },
+  {
+    "path": "consumer/main.cpp",
+    "bytes": 510,
+    "sha256": "1e7a99217d7e96c223d331853bb0ac06d2a91eb60d989a26947ffce519104abb"
+  },
+  {
+    "path": "LICENSE",
+    "bytes": 192,
+    "sha256": "f5fd339204688a022c0d87d41edfbeb1702b123bf5c1305f1ed78b1feff3c7d0"
+  },
+  {
+    "path": "modules/acoustic-sdk/CMakeLists.txt",
+    "bytes": 643,
+    "sha256": "495d8d8d4cf0dd23eb7fc02af9fc8badc5803f0b318626c35fb6d4ea85875cfa"
+  },
+  {
+    "path": "modules/acoustic-sdk/src/main.cpp",
+    "bytes": 3807,
+    "sha256": "a8bdd37c64148d67e2061f30ff37cca4a5fd6b8ef85b5c83f71e71dbb2eb155f"
+  },
+  {
+    "path": "modules/acoustic-sdk/src/native.hpp",
+    "bytes": 6864,
+    "sha256": "b9ee3f70fe58dd85a550c9ce70bccf29bacfded2002405ecaa5a483341f90f13"
+  },
+  {
+    "path": "modules/acoustic-sdk/src/workflows.hpp",
+    "bytes": 10341,
+    "sha256": "d348effd6043ad4db413c3fb64924eb548c438bd50b9d882b92ed2a9203f863d"
+  },
+  {
+    "path": "modules/mems/CMakeLists.txt",
+    "bytes": 1711,
+    "sha256": "96be81134d001a079ee199396f764b0b03792b79425cfcf0a4ecc85acbab89d5"
+  },
+  {
+    "path": "modules/mems/include/multipeec/mems_circuit.hpp",
+    "bytes": 681,
+    "sha256": "5d1f7307386949a94941810d4c1da3602edbeddba9020969fad20ad2c951a734"
+  },
+  {
+    "path": "modules/mems/include/multipeec/mems_field.hpp",
+    "bytes": 927,
+    "sha256": "08655e1a21a9695a0af294a3a20188d1c9eab33723f520bcfc1c0f01b297c5b7"
+  },
+  {
+    "path": "modules/mems/src/circuit_main.cpp",
+    "bytes": 1079,
+    "sha256": "1f71cc13ad598d5b36bad92e82dac3048ffa193dcb67f210a87bd2bdfd3bcc33"
+  },
+  {
+    "path": "modules/mems/src/circuit.cpp",
+    "bytes": 21426,
+    "sha256": "2206ac4f2a0862eb0283ef9889a67140661e3cd4d200a2c4a8979b09066b5400"
+  },
+  {
+    "path": "modules/mems/src/mems_field_main.cpp",
+    "bytes": 615,
+    "sha256": "f709b26b499293125b5fd411f4133c4461c7f535a0310c0157d49969ac83ce23"
+  },
+  {
+    "path": "modules/mems/src/mems_field.cpp",
+    "bytes": 24641,
+    "sha256": "24708b22778046aa95c20dce6e02cfcefa1d070f0343a0ad63a0cdce63c71b70"
+  },
+  {
+    "path": "modules/mems/src/mems_mesh.cpp",
+    "bytes": 13140,
+    "sha256": "93da92676a8ceced5d7345d4e1f9be142bd5f1d6c778323b640f30a077b55367"
+  },
+  {
+    "path": "modules/mems/src/mesh_check.cpp",
+    "bytes": 9587,
+    "sha256": "d5b230a31edcca12414fead0b0d74552ae25db87eaa9ec9383a660a9209946e0"
+  },
+  {
+    "path": "modules/mems/src/native_io.hpp",
+    "bytes": 12041,
+    "sha256": "3b64b67f710aabb9005adbf37e165e3baf5110715ad21af3ba9d17ed98f16c41"
+  },
+  {
+    "path": "modules/saw/CMakeLists.txt",
+    "bytes": 3043,
+    "sha256": "ee8bde1bbcf4bc45f2ac5b943a47004248d46575a7fd43ca54d5fff3e2fd19bf"
+  },
+  {
+    "path": "modules/saw/include/multipeec/saw_field.hpp",
+    "bytes": 1245,
+    "sha256": "d6c5bcf177da9c5a7662da814b039b1a01ce31d01216f34ccecf8b1119972fd7"
+  },
+  {
+    "path": "modules/saw/include/multipeec/saw_identify.hpp",
+    "bytes": 447,
+    "sha256": "c914d18545c3c65fc9ddb55f228b09d4c41062f6672f52a44b1ce2a828b29773"
+  },
+  {
+    "path": "modules/saw/include/multipeec/saw.hpp",
+    "bytes": 1257,
+    "sha256": "08c6e987e0a0971d290486c8c15b1f9e9ff2e6666d4442b49e5132979c290812"
+  },
+  {
+    "path": "modules/saw/src/case.cpp",
+    "bytes": 5912,
+    "sha256": "d404bdbe1748e08952edda86a20574cee924b4fa0f7ddc63dac937da3bf2201e"
+  },
+  {
+    "path": "modules/saw/src/circuit.cpp",
+    "bytes": 10301,
+    "sha256": "0a440e60de42a3f4383185b241647749e849dfa8d8a9868e65bc30df15a385da"
+  },
+  {
+    "path": "modules/saw/src/delay_model.cpp",
+    "bytes": 18483,
+    "sha256": "87c88ba1e6570f1ce2a383247f8fa2c464844bb882b22e4d63bd5dd3d32850ca"
+  },
+  {
+    "path": "modules/saw/src/field_main.cpp",
+    "bytes": 1922,
+    "sha256": "364d26ca36d3d461f1233b2a30a32c37834e15f2d4170ccac119e7b03fc945a1"
+  },
+  {
+    "path": "modules/saw/src/field.cpp",
+    "bytes": 37724,
+    "sha256": "75a6a6238b8d1f1cab41f44a187c20491478b0c7baaa826382c40bec811aca0a"
+  },
+  {
+    "path": "modules/saw/src/identify_main.cpp",
+    "bytes": 619,
+    "sha256": "28e2f0c16596a5442bd3f380305e9e1d2541cf9854c615a818863385a045a74c"
+  },
+  {
+    "path": "modules/saw/src/identify.cpp",
+    "bytes": 24155,
+    "sha256": "4925b17773ef62ecfd72f0d038ccc957cd97d57f1c5e254e472f0fadb0cd348d"
+  },
+  {
+    "path": "modules/saw/src/main.cpp",
+    "bytes": 836,
+    "sha256": "440672e4ccd6d550b2c370a4a7eb7f29e36753532356738436df47538e176881"
+  },
+  {
+    "path": "modules/saw/src/mesh.cpp",
+    "bytes": 8850,
+    "sha256": "672879f866da440765f495cf621f68145322f58cfda160ab4b7637c4c21c51ce"
+  },
+  {
+    "path": "modules/saw/src/propagation_main.cpp",
+    "bytes": 12657,
+    "sha256": "7148f22331b698cfe7d43dd701b446f197af659770c26129efe04561dd4d5001"
+  },
+  {
+    "path": "modules/saw/tests/compare_field_spice.cpp",
+    "bytes": 6249,
+    "sha256": "cac389ed016027de9cb6fe1b9f6b9c891798700ee15087c68f99722baecfb0df"
+  },
+  {
+    "path": "modules/saw/tests/verify_continuum.cpp",
+    "bytes": 6647,
+    "sha256": "4e699000bda5ccdbda6f20fb1bb8c81b313c70c75d8842417dea56a73971c3c3"
+  },
+  {
+    "path": "modules/saw/tests/verify_sweep.cpp",
+    "bytes": 11940,
+    "sha256": "11d926c6d4aaea11700f8a223483fce73ccdd56e1fb681af05c91b599fa427c0"
+  },
+  {
+    "path": "third_party/optical-fem-mesh-modules-20260915/include/optical_fem/geometry/conformal_mesh.hpp",
+    "bytes": 1081,
+    "sha256": "ada122cc586b9d8ac13c37e81e875d0245cd5e6c5fb6866d9276949306cbef47"
+  },
+  {
+    "path": "third_party/optical-fem-mesh-modules-20260915/src/geometry/conformal_mesh.cpp",
+    "bytes": 21693,
+    "sha256": "94b68edbcce29e7144a513ab72f89d8ef711ab95087f215c3aaf8d7151cf8d43"
+  },
+  {
+    "path": "third_party/picojson-1.3.0/picojson.h",
+    "bytes": 26102,
+    "sha256": "5ddf7276d04926da7be243e7af49258e78cc27278ee9097ba45b942c7a6b5f9d"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "platform": "Windows x64",
+  "packages": [
+    {"id":"gmsh","filename":"gmsh-4.15.2-Windows64.zip","url":"https://gmsh.info/bin/Windows/gmsh-4.15.2-Windows64.zip","sha256":"a8208b56aedee3434907a893e303422acacd9003140766e09f2abbc664ba7157","required":["gmsh-4.15.2-Windows64/gmsh.exe"]},
+    {"id":"opencfs","filename":"CFS-2026W-Windows.zip","url":"https://gitlab.com/api/v4/projects/12930334/packages/generic/openCFS/2026W/CFS-2026W-Windows.zip","sha256":"6582e08530827cba2fe6f68a9135a389aa0e93aa69625c02f19c061b1572be96","required":["CFS-2026W-Windows/bin/cfs.exe","CFS-2026W-Windows/share/xml"]},
+    {"id":"hdf5","filename":"h5py-3.16.0-cp312-cp312-win_amd64.whl","url":"https://files.pythonhosted.org/packages/03/c1/0976b235cf29ead553e22f2fb6385a8252b533715e00d0ae52ed7b900582/h5py-3.16.0-cp312-cp312-win_amd64.whl","sha256":"96b422019a1c8975c2d5dadcf61d4ba6f01c31f92bbde6e4649607885fe502d6","required":["h5py/hdf5.dll","h5py/hdf5_hl.dll","h5py/z.dll"]},
+    {"id":"ngspice","filename":"ngspice-47_64.7z","url":"https://sourceforge.net/projects/ngspice/files/ng-spice-rework/47/ngspice-47_64.7z/download","sha256":"59225971bd68cdd1199443649aa4615a9e6d684933f205ab49006a3942518f5a","required":["Spice64/bin/ngspice_con.exe"]}
+  ]
+}

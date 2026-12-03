@@ -1,0 +1,91 @@
+{
+  "field_error_use": "Recorded model discrepancy. Holdout samples and native open receive were excluded from identification. No experimental data used.",
+  "field_load_provenance": "Native open-circuit field phasor; loaded field port prediction is -Isc\/(Y+1\/R+j*2*pi*f*C). All comparisons use complex phasors.",
+  "holdout_field_vs_ngspice": {
+    "isc_A_per_Pa": {
+      "complex_nrmse": 0.0048086239429166724,
+      "max_abs_complex_error": 3.3823293914509581e-09,
+      "max_abs_error_over_peak_reference": 0.005053247341502554,
+      "points": 10
+    },
+    "vload_V_per_Pa": {
+      "complex_nrmse": 0.0065317719269804434,
+      "max_abs_complex_error": 0.0001699947014719884,
+      "max_abs_error_over_peak_reference": 0.0068400466651899047,
+      "points": 10
+    },
+    "voc_V_per_Pa": {
+      "complex_nrmse": 0.0067637664966519514,
+      "max_abs_complex_error": 0.00019854330389147259,
+      "max_abs_error_over_peak_reference": 0.0070681655765784676,
+      "points": 10
+    },
+    "z_ohm": {
+      "complex_nrmse": 0.0010683525212512133,
+      "max_abs_complex_error": 103.35499093357596,
+      "max_abs_error_over_peak_reference": 0.0024628329149353752,
+      "points": 10
+    }
+  },
+  "model_vs_ngspice": {
+    "isc_A_per_Pa": {
+      "complex_nrmse": 1.3955623369140726e-14,
+      "max_abs_complex_error": 1.8241346664780913e-20,
+      "max_abs_error_over_peak_reference": 1.6590383893194307e-14,
+      "points": 31
+    },
+    "vload_V_per_Pa": {
+      "complex_nrmse": 1.4852140313397308e-14,
+      "max_abs_complex_error": 3.5089472603204863e-16,
+      "max_abs_error_over_peak_reference": 1.4135753863441915e-14,
+      "points": 31
+    },
+    "voc_V_per_Pa": {
+      "complex_nrmse": 1.7181854066093155e-14,
+      "max_abs_complex_error": 5.7380289390621797e-16,
+      "max_abs_error_over_peak_reference": 2.0450507070854594e-14,
+      "points": 31
+    },
+    "z_ohm": {
+      "complex_nrmse": 1.7098847240705176e-15,
+      "max_abs_complex_error": 1.795209844159688e-10,
+      "max_abs_error_over_peak_reference": 4.2743652605891207e-15,
+      "points": 31
+    }
+  },
+  "model_vs_ngspice_pass": true,
+  "model_vs_ngspice_peak_normalized_limit": 9.9999999999999995e-08,
+  "norton_open_vs_native_open_field": {
+    "complex_nrmse": 2.3621850944853765e-05,
+    "max_abs_complex_error": 9.409280759047008e-07,
+    "max_abs_error_over_peak_reference": 3.3497153043152629e-05,
+    "points": 31
+  },
+  "training_field_vs_ngspice": {
+    "isc_A_per_Pa": {
+      "complex_nrmse": 0.0030113780422843244,
+      "max_abs_complex_error": 3.1169144330186094e-09,
+      "max_abs_error_over_peak_reference": 0.0028421909326470222,
+      "points": 21
+    },
+    "vload_V_per_Pa": {
+      "complex_nrmse": 0.0026931154058112959,
+      "max_abs_complex_error": 4.6364245671107696e-05,
+      "max_abs_error_over_peak_reference": 0.0021103824733649909,
+      "points": 21
+    },
+    "voc_V_per_Pa": {
+      "complex_nrmse": 0.002718443812011217,
+      "max_abs_complex_error": 5.2391870253178047e-05,
+      "max_abs_error_over_peak_reference": 0.0022377167088871749,
+      "points": 21
+    },
+    "z_ohm": {
+      "complex_nrmse": 0.00041765732504670433,
+      "max_abs_complex_error": 29.63946593352361,
+      "max_abs_error_over_peak_reference": 0.00082826093967092206,
+      "points": 21
+    }
+  }
+}
+

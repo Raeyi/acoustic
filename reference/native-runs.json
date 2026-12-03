@@ -1,0 +1,73 @@
+{
+  "platform": "Windows x64",
+  "entry": "bin/acoustic-run.exe all",
+  "environment": "Native SDK runtime; process search path restricted to Windows system directories, no interpreter on PATH",
+  "cases": [
+    {
+      "case": "dual-idt",
+      "stages": [
+        "prepare",
+        "field",
+        "fit"
+      ],
+      "native_processes": [
+        "gmsh.exe",
+        "saw-field.exe",
+        "saw-field.exe",
+        "saw-field.exe",
+        "saw-propagation.exe",
+        "saw-identify.exe",
+        "saw-delay-model.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "saw-verify.exe",
+        "saw-compare.exe"
+      ],
+      "field_sha256": "d7a0ba5cc987b153288d0bfbd44cd8a64771a0486ff87933a6a60278edba16a9",
+      "frequency_points": 81
+    },
+    {
+      "case": "mems-pmut-sensor",
+      "stages": [
+        "prepare",
+        "field",
+        "fit"
+      ],
+      "native_processes": [
+        "gmsh.exe",
+        "mems-field.exe",
+        "mems-circuit.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "mems-circuit.exe"
+      ],
+      "field_sha256": "e1a1a7df720d2a98501f6ebd46dabd0f3774ebc3b980a1dd73fd137f0a69c1e1",
+      "frequency_points": 31
+    },
+    {
+      "case": "mems-thin-film-pressure",
+      "stages": [
+        "prepare",
+        "field",
+        "fit"
+      ],
+      "native_processes": [
+        "gmsh.exe",
+        "mems-field.exe",
+        "mems-circuit.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "ngspice_con.exe",
+        "mems-circuit.exe"
+      ],
+      "field_sha256": "ba4c21a3e482378a1bd5ba4add5bd0890f5d7b3c482717b752328bb36bc56b2c",
+      "frequency_points": 41
+    }
+  ],
+  "mesh_comparison": "mems/native-mesh-acceptance",
+  "solver_origin": "field frequency ledgers and exit codes; upstream reference curves excluded from fitting"
+}

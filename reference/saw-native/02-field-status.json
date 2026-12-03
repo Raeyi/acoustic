@@ -1,0 +1,65 @@
+{
+  "commands": [
+    {
+      "arguments": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\01-input\\layout.msh",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\01-input\\simulation.json",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\01-input\\materials.json",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\opencfs\/CFS-2026W-Windows\/bin\/cfs.exe",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\hdf5\/h5py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\wide"
+      ],
+      "exit_code": 0,
+      "log": "field.log",
+      "peak_rss_bytes_direct_process": 20664320,
+      "tool": "saw-field.exe",
+      "wall_s": 80.358972699999995
+    },
+    {
+      "arguments": [
+        "surface",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\wide",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\hdf5\/h5py",
+        "0.000135",
+        "0.00030499999999999999",
+        "171",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\surface.csv"
+      ],
+      "exit_code": 0,
+      "log": "probe.log",
+      "peak_rss_bytes_direct_process": 12931072,
+      "tool": "saw-field.exe",
+      "wall_s": 0.92676709999999995
+    },
+    {
+      "arguments": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\01-input\\layout.msh",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\control-simulation.json",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\control-materials.json",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\opencfs\/CFS-2026W-Windows\/bin\/cfs.exe",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\hdf5\/h5py",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\clamped"
+      ],
+      "exit_code": 0,
+      "log": "clamped.log",
+      "peak_rss_bytes_direct_process": 14598144,
+      "tool": "saw-field.exe",
+      "wall_s": 6.3418920999999999
+    }
+  ],
+  "prepared_inputs": {
+    "geometry.geo": "43f426a4d10be48f18de20ca9c3599a6ce1db09069e5e461c69273c82b7dbc94",
+    "layout.msh": "3819d841b5b0ba2569f5763b02b013431184d118f87ac3e09fea43e29c84c4f4",
+    "materials.json": "3407c3d83744dea2efec885bf872c63fd9a6fee1f2a0a985883ec6a2b2808e8f",
+    "simulation.json": "45d94b3f583ca04f7ac9d7f3bc7864d62c52f32b0116af1f37c46dff3cc6738e"
+  },
+  "sha256": {
+    "clamped\/field_y.csv": "cfee866af2c8c4508caf66f753299c3197c4117e265b42a0158283b6a2579c23",
+    "port-model.json": "9b5aa49a29d36edd609a6645dc722f532954940e94560ce53328f43d32bbe847",
+    "surface.csv": "ecb96ef38b697d4d96116db94f59dc9d2515b18b191135c3347633a3ed888127",
+    "wide\/field_y.csv": "d7a0ba5cc987b153288d0bfbd44cd8a64771a0486ff87933a6a60278edba16a9"
+  },
+  "stage": "field",
+  "status": "completed"
+}
+

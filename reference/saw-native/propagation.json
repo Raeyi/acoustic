@@ -1,0 +1,16 @@
+{
+  "input": "surface.csv",
+  "length_m": 0.00017,
+  "carrier_hz": 100000000,
+  "delay_s": 2.821240255177113e-08,
+  "phase_velocity_m_s": 6025.718642290097,
+  "local_spatial_group_delay_s": 2.312049660282557e-08,
+  "group_slope_samples": 3,
+  "group_slope_bounds_hz": [99000000,101000000],
+  "alpha_signed_np_per_m": -217.2133501838235,
+  "attenuation_np_per_m": 0,
+  "attenuation_identified": false,
+  "relative_complex_rms_residual": 0.5274340833004202,
+  "velocity_search_m_s": [3500,12000],
+  "interpretation": "One reciprocal complex spatial pair with four independent complex excitations/polarizations. Main interval trims 5% each end. Effective TEM-line delay is phase delay at carrier; d(beta L)/domega uses the carrier and its adjacent swept frequencies. Signed alpha may reflect interference. If attenuation gate fails, exported zero is a lossless propagation approximation, not measured zero loss. Gate: positive all six carrier estimates, max/min <=1.5, all residuals <=0.15."
+}

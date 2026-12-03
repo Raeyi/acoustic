@@ -1,0 +1,136 @@
+{
+  "attenuation_identified": false,
+  "commands": [
+    {
+      "arguments": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\surface.csv",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\propagation",
+        "0.000135",
+        "0.00030499999999999999",
+        "100000000",
+        "3500",
+        "12000"
+      ],
+      "exit_code": 0,
+      "log": "propagation.log",
+      "peak_rss_bytes_direct_process": 8032256,
+      "tool": "saw-propagation.exe",
+      "wall_s": 0.45127400000000001
+    },
+    {
+      "arguments": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\wide\/field_y.csv",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\01-input\\simulation.json",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\diagonal"
+      ],
+      "exit_code": 0,
+      "log": "identify.log",
+      "peak_rss_bytes_direct_process": 39718912,
+      "tool": "saw-identify.exe",
+      "wall_s": 1.0173842
+    },
+    {
+      "arguments": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\wide\/field_y.csv",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\clamped\/field_y.csv",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\diagonal\\model.json",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\propagation\\propagation.json",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\circuit"
+      ],
+      "exit_code": 0,
+      "log": "delay-model.log",
+      "peak_rss_bytes_direct_process": 6852608,
+      "tool": "saw-delay-model.exe",
+      "wall_s": 0.24374670000000001
+    },
+    {
+      "arguments": [
+        "-n",
+        "-b",
+        "-r",
+        "port1_y.raw",
+        "-o",
+        "port1_y.log",
+        "port1_y.sp"
+      ],
+      "exit_code": 0,
+      "log": "port1_y.log",
+      "peak_rss_bytes_direct_process": 13352960,
+      "tool": "ngspice_con.exe",
+      "wall_s": 0.083972500000000005
+    },
+    {
+      "arguments": [
+        "-n",
+        "-b",
+        "-r",
+        "port2_y.raw",
+        "-o",
+        "port2_y.log",
+        "port2_y.sp"
+      ],
+      "exit_code": 0,
+      "log": "port2_y.log",
+      "peak_rss_bytes_direct_process": 13365248,
+      "tool": "ngspice_con.exe",
+      "wall_s": 0.091942099999999999
+    },
+    {
+      "arguments": [
+        "-n",
+        "-b",
+        "-r",
+        "loaded_tx.raw",
+        "-o",
+        "loaded_tx.log",
+        "loaded_tx.sp"
+      ],
+      "exit_code": 0,
+      "log": "loaded_tx.log",
+      "peak_rss_bytes_direct_process": 14123008,
+      "tool": "ngspice_con.exe",
+      "wall_s": 0.4447352
+    },
+    {
+      "arguments": [
+        "--ng-only",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\circuit\\wide\\port1_y.raw",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\circuit\\wide\\port2_y.raw",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\circuit\\wide\\loaded_tx.raw",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\circuit\\wide\\response.csv",
+        "50",
+        "50",
+        "50"
+      ],
+      "exit_code": 0,
+      "log": "verify.log",
+      "peak_rss_bytes_direct_process": 5836800,
+      "tool": "saw-verify.exe",
+      "wall_s": 0.060495
+    },
+    {
+      "arguments": [
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\02-field\\wide\/field_y.csv",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\circuit\\wide\\response.csv",
+        "50",
+        "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\mems-sensor-validation-20261126\\release-dual-idt\\03-fit\\circuit\\wide\\field-spice.csv"
+      ],
+      "exit_code": 0,
+      "log": "compare.log",
+      "peak_rss_bytes_direct_process": 5877760,
+      "tool": "saw-compare.exe",
+      "wall_s": 0.068105200000000005
+    }
+  ],
+  "sha256": {
+    "circuit\/loaded_tx.sp": "b6102ceac68676a0cf0dd9a2fa1a49f470326afa9d4c921193d1f0952c016ba0",
+    "circuit\/port1_y.sp": "4eab6694d61ea7c2ba83e0cc5ca0ad81ba1a6c24856015be58dda09a02218101",
+    "circuit\/port2_y.sp": "12539d491f02f91ad8fcaee8d19976fb67fb4058c289d6b149f9a701cad2573d",
+    "circuit\/saw_model.sp": "1027ed86531f38111ea148c43e5c719711c9ed054e3eaf8075bdc02baba7120d",
+    "circuit\/wide\/field-spice.csv": "017498d16ce9639071e760d374ba2e77edc4e1794ee78ac499ee2bd307d95ff2",
+    "circuit\/wide\/response.csv": "dd7c752ecde0a592526ee636fcf2abdd3cffcbdea054dcc179197695641dabab"
+  },
+  "stage": "fit",
+  "status": "completed"
+}
+

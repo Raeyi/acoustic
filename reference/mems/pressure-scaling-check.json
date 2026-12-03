@@ -1,0 +1,27 @@
+{
+  "y_S": {
+    "expected_ratio": 1.0,
+    "abs_ratio": 0.9999995934898813,
+    "relative_complex_error": 4.093824219429641E-07
+  },
+  "tx_pressure_Pa_per_V": {
+    "expected_ratio": 1.0,
+    "abs_ratio": 0.9999973656828551,
+    "relative_complex_error": 2.6571537096427805E-06
+  },
+  "voc_V_per_Pa": {
+    "expected_ratio": 0.5,
+    "abs_ratio": 0.4999985731331018,
+    "relative_complex_error": 2.9154810640906857E-06
+  },
+  "i_sc_A_per_Pa": {
+    "expected_ratio": 0.5,
+    "abs_ratio": 0.49999868285347354,
+    "relative_complex_error": 2.657138527896996E-06
+  },
+  "tx_center_m_per_V": {
+    "expected_ratio": 1.0,
+    "abs_ratio": 0.9999973470948772,
+    "relative_complex_error": 2.6758093999143913E-06
+  }
+}

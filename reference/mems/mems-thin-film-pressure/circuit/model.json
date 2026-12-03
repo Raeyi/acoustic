@@ -1,0 +1,23 @@
+{
+  "C0_F": 5.6797556192814339e-11,
+  "Cm_F": 2.1052126311015454e-13,
+  "G_loss_S": 4.6265574825695892e-08,
+  "G_m_S": 8.4203698525920517e-06,
+  "Lm_H": 32.318604349071855,
+  "Q_loaded": 104.33006622893087,
+  "Rm_ohm": 118759.6290312793,
+  "background_charge_C_per_Pa": 7.8592030173922657e-17,
+  "drive_pressure_rms_Pa": 0.5,
+  "drive_voltage_rms_V": 0.20000000000000001,
+  "fit_inputs": "Complex Y and short-circuit I\/Pa only; rows 2,5,8,... (zero-based) held out. Native open-circuit V\/Pa is blind at every frequency.",
+  "frequency_Hz": 61016.2972563781,
+  "motional_current_A_per_Pa": -3.0698241507634566e-07,
+  "open_bench_bleed_ohm": 1000000000000000,
+  "pressure_reference": "External applied front pressure amplitude, with a free rear surface; positive pressure gives traction toward -z.",
+  "readout_capacitance_F": 2.7e-11,
+  "readout_resistance_ohm": 500000,
+  "schema": "multipeec.mems.bvd-pressure.v1",
+  "scope": "One loaded motional mode plus parallel C and loss G. Pressure controls motional force and background charge. Fixed field boundary and medium; pressure input draws no acoustic flow. Mechanical mass, effective area, transformer ratio, and separate structural\/radiation loss are not uniquely identified.",
+  "training_objective": 0.00040684247209758426
+}
+

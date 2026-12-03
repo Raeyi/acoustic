@@ -1,0 +1,403 @@
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		5.200000000000000e+04,0.000000000000000e+00
+	-1.208786488599596e-03,-4.570473016419010e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		5.160000000000000e+04,0.000000000000000e+00
+	-1.312014107791743e-03,-5.321282275930059e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		5.120000000000000e+04,0.000000000000000e+00
+	-1.433294113530628e-03,-6.275564889173322e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		5.080000000000000e+04,0.000000000000000e+00
+	-1.577791464033852e-03,-7.514459314445771e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		5.040000000000000e+04,0.000000000000000e+00
+	-1.752843691671005e-03,-9.164057553847411e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		5.000000000000000e+04,0.000000000000000e+00
+	-1.969233603196567e-03,-1.142898489171810e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.960000000000000e+04,0.000000000000000e+00
+	-2.243471317722862e-03,-1.465933357052225e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.920000000000000e+04,0.000000000000000e+00
+	-2.602155812185394e-03,-1.949492198637069e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.880000000000000e+04,0.000000000000000e+00
+	-3.091001902305982e-03,-2.720852447375536e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.840000000000000e+04,0.000000000000000e+00
+	-3.795530367111460e-03,-4.063551034231638e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.800000000000000e+04,0.000000000000000e+00
+	-4.895338629222694e-03,-6.718329107135894e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.760000000000000e+04,0.000000000000000e+00
+	-6.834995219489866e-03,-1.315098729575351e-03
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.720000000000000e+04,0.000000000000000e+00
+	-1.099530337445430e-02,-3.580071876933061e-03
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.680000000000000e+04,0.000000000000000e+00
+	-1.884676224498147e-02,-2.078600393010311e-02
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.640000000000000e+04,0.000000000000000e+00
+	1.857180975289192e-02,-1.430757169526001e-02
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.600000000000000e+04,0.000000000000000e+00
+	1.018323069913875e-02,-2.872709960563815e-03
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.560000000000000e+04,0.000000000000000e+00
+	6.582849959625053e-03,-1.128054440676146e-03
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.520000000000000e+04,0.000000000000000e+00
+	4.838290892246659e-03,-5.920274729515477e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.480000000000000e+04,0.000000000000000e+00
+	3.824584643458108e-03,-3.622610860917026e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.440000000000000e+04,0.000000000000000e+00
+	3.165000063229614e-03,-2.435863426592830e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.400000000000000e+04,0.000000000000000e+00
+	2.702437060454350e-03,-1.745493592392198e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.360000000000000e+04,0.000000000000000e+00
+	2.360417412384816e-03,-1.309353838717269e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.320000000000000e+04,0.000000000000000e+00
+	2.097403138976526e-03,-1.016616775455305e-04
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.280000000000000e+04,0.000000000000000e+00
+	1.888934020731500e-03,-8.108022975024470e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.240000000000000e+04,0.000000000000000e+00
+	1.719685135536764e-03,-6.606956464131601e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.200000000000000e+04,0.000000000000000e+00
+	1.579572740873910e-03,-5.479155204438963e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.160000000000000e+04,0.000000000000000e+00
+	1.461692984911969e-03,-4.610710516860765e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.120000000000000e+04,0.000000000000000e+00
+	1.361161404295424e-03,-3.928007661435853e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.080000000000000e+04,0.000000000000000e+00
+	1.274425591460307e-03,-3.381770893880445e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.040000000000000e+04,0.000000000000000e+00
+	1.198840468571208e-03,-2.938016645729078e-05
+Title: pmut receive_open -- run ngspice -b -r receive_open.raw receive_open.sp
+Date: Thu Nov 26 18:41:21  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	v(terminal)	voltage
+Values:
+0		4.000000000000000e+04,0.000000000000000e+00
+	1.132396208583791e-03,-2.572697835754615e-05

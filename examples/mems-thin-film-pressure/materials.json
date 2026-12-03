@@ -1,0 +1,132 @@
+{
+  "schema": "multipeec-pmut-materials-v1",
+  "units": "SI",
+  "axes": "polarization along plate normal +z; material vectors x,y,z; Voigt xx yy zz yz xz xy, engineering shear",
+  "solids": {
+    "BackingSi": {
+      "density_kg_m3": 2329,
+      "young_pa": 169000000000.0,
+      "poisson_ratio": 0.28,
+      "provenance": "Nominal isotropic in-plane approximation for silicon, crystal cut and elastic biaxial modulus of the fabricated wafer not established."
+    },
+    "OxideFilm": {
+      "density_kg_m3": 2200,
+      "young_pa": 70000000000.0,
+      "poisson_ratio": 0.17,
+      "provenance": "Assumed nominal isotropic SiO2. Device-specific film not reported."
+    },
+    "AlNfilm": {
+      "density_kg_m3": 3260,
+      "c_E_pa": [
+        [
+          410000000000.0,
+          137000000000.0,
+          99000000000.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          137000000000.0,
+          410000000000.0,
+          99000000000.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          99000000000.0,
+          99000000000.0,
+          389000000000.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          125000000000.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          125000000000.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          136500000000.0
+        ]
+      ],
+      "e_C_m2": [
+        [
+          0,
+          0,
+          0,
+          0,
+          -0.48,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -0.48,
+          0,
+          0
+        ],
+        [
+          -0.58,
+          -0.58,
+          1.55,
+          0,
+          0,
+          0
+        ]
+      ],
+      "epsilon_S_relative": [
+        10.16468160635717,
+        10.16468160635717,
+        12.423499741103209
+      ],
+      "mechanical_loss_factor": 0.004,
+      "dielectric_loss_tangent": 0.002,
+      "provenance": "AlN stiffness, density, piezoelectric constants and permittivity from Micromachines 2023, Table 2 (https://doi.org/10.3390/mi14051065). C66=(C11-C12)/2, tabulated dielectric entries treated as clamped. Nominal loss factors apply to this synthetic design."
+    }
+  },
+  "electrodes": {
+    "AlSignal": {
+      "density_kg_m3": 2700,
+      "young_pa": 70000000000.0,
+      "poisson_ratio": 0.33,
+      "thickness_m": 1.5e-07,
+      "surface": "SignalSheet",
+      "provenance": "Illustrative 150 nm aluminum film; nominal isotropic bulk properties."
+    },
+    "MoReturn": {
+      "density_kg_m3": 10200,
+      "thickness_m": 1.2e-07,
+      "young_pa": 329000000000.0,
+      "poisson_ratio": 0.31,
+      "provenance": "Illustrative 120 nm molybdenum film; nominal isotropic bulk properties.",
+      "surface": "ReturnSheet"
+    }
+  },
+  "fluid": {
+    "density_kg_m3": 1.183,
+    "sound_speed_m_s": 345.5,
+    "temperature_C": 23.0,
+    "relative_humidity": 0.78,
+    "reference_pressure_Pa": 101325,
+    "provenance": "Nominal lossless room air. Pressure is an externally prescribed uniform front face traction with an acoustically unloaded rear."
+  }
+}

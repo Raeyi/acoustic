@@ -1,0 +1,533 @@
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		7.000000000000000e+04,0.000000000000000e+00
+	1.854666557396204e-10,-5.349553263330989e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.960000000000000e+04,0.000000000000000e+00
+	2.020498693766470e-10,-5.582438726062075e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.920000000000000e+04,0.000000000000000e+00
+	2.210609936061056e-10,-5.837914821617521e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.880000000000000e+04,0.000000000000000e+00
+	2.430043681947247e-10,-6.119444115879167e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.840000000000000e+04,0.000000000000000e+00
+	2.685231008727349e-10,-6.431233911537091e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.800000000000000e+04,0.000000000000000e+00
+	2.984476472384221e-10,-6.778447471069298e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.760000000000000e+04,0.000000000000000e+00
+	3.338654755455696e-10,-7.167491293611275e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.720000000000000e+04,0.000000000000000e+00
+	3.762229658141072e-10,-7.606412352069929e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.680000000000000e+04,0.000000000000000e+00
+	4.274777907792880e-10,-8.105457595400369e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.640000000000000e+04,0.000000000000000e+00
+	4.903325222350164e-10,-8.677878427612026e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.600000000000000e+04,0.000000000000000e+00
+	5.686029806316346e-10,-9.341114640011778e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.560000000000000e+04,0.000000000000000e+00
+	6.678180140262266e-10,-1.011858338681220e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.520000000000000e+04,0.000000000000000e+00
+	7.962329708911167e-10,-1.104246533257359e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.480000000000000e+04,0.000000000000000e+00
+	9.666178035874205e-10,-1.215819786834933e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.440000000000000e+04,0.000000000000000e+00
+	1.199577046035214e-09,-1.353202226892421e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.400000000000000e+04,0.000000000000000e+00
+	1.530103293795615e-09,-1.526428330221060e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.360000000000000e+04,0.000000000000000e+00
+	2.021519412609895e-09,-1.751424347037652e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.320000000000000e+04,0.000000000000000e+00
+	2.798054761103674e-09,-2.054966613189332e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.280000000000000e+04,0.000000000000000e+00
+	4.130732954419027e-09,-2.485435085236984e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.240000000000000e+04,0.000000000000000e+00
+	6.703490501661605e-09,-3.138402277334752e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.200000000000000e+04,0.000000000000000e+00
+	1.264578466584080e-08,-4.221839904344328e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.160000000000000e+04,0.000000000000000e+00
+	3.102835000299884e-08,-6.165789260783691e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.120000000000000e+04,0.000000000000000e+00
+	1.101501828442512e-07,-6.910940693134523e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.080000000000000e+04,0.000000000000000e+00
+	9.908561627223820e-08,7.340713433693255e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.040000000000000e+04,0.000000000000000e+00
+	2.797193895910048e-08,5.923892499940592e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		6.000000000000000e+04,0.000000000000000e+00
+	1.155424352768527e-08,4.048178125955584e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.960000000000000e+04,0.000000000000000e+00
+	6.134977057995793e-09,3.005232782203555e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.920000000000000e+04,0.000000000000000e+00
+	3.764564012002937e-09,2.372681402041563e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.880000000000000e+04,0.000000000000000e+00
+	2.531630094690014e-09,1.953474824599259e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.840000000000000e+04,0.000000000000000e+00
+	1.812680057872223e-09,1.656703555834854e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.800000000000000e+04,0.000000000000000e+00
+	1.358284613850367e-09,1.436065115847815e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.760000000000000e+04,0.000000000000000e+00
+	1.053441069262692e-09,1.265796059998626e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.720000000000000e+04,0.000000000000000e+00
+	8.393205796482533e-10,1.130505860132561e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.680000000000000e+04,0.000000000000000e+00
+	6.833479773687019e-10,1.020463239801382e-08
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.640000000000000e+04,0.000000000000000e+00
+	5.663237887272462e-10,9.292255324222108e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.600000000000000e+04,0.000000000000000e+00
+	4.763467060929917e-10,8.523627610274934e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.560000000000000e+04,0.000000000000000e+00
+	4.057260024321458e-10,7.867310161054614e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.520000000000000e+04,0.000000000000000e+00
+	3.493153252977101e-10,7.300385513506751e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.480000000000000e+04,0.000000000000000e+00
+	3.035670821660471e-10,6.805760307857336e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.440000000000000e+04,0.000000000000000e+00
+	2.659723776349767e-10,6.370429323835649e-09
+Title: pmut receive_short -- run ngspice -b -r receive_short.raw receive_short.sp
+Date: Thu Nov 26 18:40:57  2026
+Command: ngspice-47, Build Aug 11 2026   13:55:25
+Plotname: AC Analysis
+Flags: complex
+No. Variables: 2
+No. Points: 1       
+Variables:
+	0	frequency	frequency
+	1	i(vshort)	current
+Values:
+0		5.400000000000000e+04,0.000000000000000e+00
+	2.347169231219424e-10,5.984324379268764e-09

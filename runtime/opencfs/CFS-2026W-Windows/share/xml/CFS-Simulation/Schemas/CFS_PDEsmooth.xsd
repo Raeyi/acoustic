@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+  targetNamespace="http://www.cfs++.org/simulation"
+  xmlns="http://www.cfs++.org/simulation"
+  xmlns:cfs="http://www.cfs++.org/simulation"
+  elementFormDefault="qualified">
+
+  <xsd:annotation>
+    <xsd:documentation xml:lang="en">
+      Coupled Field Solver project CFS++
+      Schema for PDE description for a smoothening PDE
+    </xsd:documentation>
+  </xsd:annotation>
+
+
+  <!-- ******************************************************************* -->
+  <!--   Definition of element for smooth PDEs -->
+  <!-- ******************************************************************* -->
+  <xsd:element name="smooth" type="DT_PDESmooth" substitutionGroup="PDEBasic">
+    <xsd:unique name="CS_SmoothRegion">
+      <xsd:selector xpath="cfs:region"/>
+      <xsd:field xpath="@name"/>
+    </xsd:unique>
+  </xsd:element>
+
+
+  <!-- ******************************************************************* -->
+  <!--   Definition of data type for smoothening PDEs -->
+  <!-- ******************************************************************* -->
+
+  <xsd:complexType name="DT_PDESmooth">
+    <xsd:complexContent>
+      <xsd:extension base="DT_PDEBasic">
+
+        <xsd:sequence>
+
+          <!-- Regions the PDE lives on -->
+          <xsd:element name="regionList" minOccurs="1" maxOccurs="1">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="region" minOccurs="1" maxOccurs="unbounded">
+                  <xsd:complexType>
+                    <xsd:attribute name="polyId" type="xsd:string" use="optional" default="default"/>
+                    <xsd:attribute name="integId" type="xsd:string" use="optional" default="default"/>
+                    <xsd:attribute name="name" type="xsd:token" use="required"/>
+                    <xsd:attribute name="nonLinIds" type="xsd:token"
+                    use="optional" default=""/>
+                  </xsd:complexType>
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+
+          <!-- List defining nonlinear types -->
+          <xsd:element name="nonLinList" minOccurs="0" maxOccurs="1">
+            <xsd:complexType>
+              <xsd:choice maxOccurs="unbounded">
+                <xsd:element name="strainStiffening" type="DT_SmoothNonLinStrain"/>
+                </xsd:choice>
+            </xsd:complexType>
+          </xsd:element>
+
+          <!-- List defining contact surface couples -->
+          <xsd:element name="contactList" minOccurs="0" maxOccurs="1">
+            <xsd:annotation>
+              <xsd:documentation xml:lang="en">
+                List defining surface pairs which get into (quasi) contact.
+              </xsd:documentation>
+            </xsd:annotation>              
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="contact" type="DT_SmoothContactIF"
+                  minOccurs="0" maxOccurs="unbounded">
+                  <xsd:annotation>
+                    <xsd:documentation xml:lang="en">
+                      Describes which surface pair gets tracked for eventual contact. The contact itself can be described with the math parser. It has to be noted that this is no true contact since the smoothPDE can't handle full contact but only offset contact, where the surfaces get very close but do not touch.
+                    </xsd:documentation>
+                  </xsd:annotation>              
+                </xsd:element>
+              </xsd:sequence>
+            </xsd:complexType>
+          </xsd:element>
+           
+
+          <!-- Initial conditions (optional) -->
+          <xsd:element name="initialValues" minOccurs="0" maxOccurs="1">
+            <xsd:complexType>
+              <xsd:choice maxOccurs="unbounded">
+
+                <!-- Initial state of previous sequence step / external file -->
+                <xsd:element name="initialState" type="DT_InitialState" minOccurs="0" maxOccurs="1"/>
+
+              </xsd:choice>
+            </xsd:complexType>
+          </xsd:element>
+
+          <!-- Boundary Conditions & Loads (optional) -->
+          <xsd:element name="bcsAndLoads" minOccurs="0" maxOccurs="1">
+            <xsd:complexType>
+              <xsd:choice maxOccurs="unbounded">
+                <!-- Dirichlet Boundary Conditions -->
+                <xsd:element name="fix"          type="DT_BcHomVector"   />
+                <xsd:element name="displacement" type="DT_BcInhomVector" />
+
+                <!-- Old Style Boundary Conditions -->
+                <xsd:element name="dirichletInhom" type="DT_SmoothID"      />
+                <xsd:element name="dirichletFileInhom" type="DT_SmoothIdFile"/>
+                <xsd:element name="neumannInhom"   type="DT_SmoothIN"      />
+                <xsd:element name="load"           type="DT_SmoothLoad"    />
+                <xsd:element name="pressure"       type="DT_BcInhomScalar"/>
+
+                <!-- Stiffness at surface -->
+                <xsd:element name="normalStiffness" type="DT_BcInhomScalar">
+                  <xsd:annotation>
+                    <xsd:documentation>Defines a stiffness in normal-direction of the boundary.</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+                <!-- Damping at surface -->
+                <xsd:element name="normalDamping" type="DT_BcInhomScalar">
+                  <xsd:annotation>
+                    <xsd:documentation>Defines a normal traction on the surface proportional to k * normal velovity, i.e.
+                      the 'value' k defines a damping konstant per area in normal-direction of the boundary.</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+                <!-- Damping at surface -->
+                <xsd:element name="normalMass" type="DT_BcInhomScalar">
+                  <xsd:annotation>
+                    <xsd:documentation>Defines a normal traction on the surface proportional to k * normal acceleration, 
+                      i.e. the scalar 'value' k specifies a mass per area acting in normal-direction.</xsd:documentation>
+                  </xsd:annotation>
+                </xsd:element>
+              </xsd:choice>
+            </xsd:complexType>
+          </xsd:element>
+
+          <!-- Desired solution values (optional) -->
+          <xsd:element name="storeResults" type="DT_SmoothStoreResults"
+            minOccurs="0" maxOccurs="1"/>
+
+        </xsd:sequence>
+
+        <xsd:attribute name="timeStepAlpha" use="optional" default="0.0" type="xsd:double">
+          <xsd:annotation>
+            <xsd:documentation>Allows to use and define alpha-time stepping method (HHT); extension of Newmark; here you define the alpha-value!</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute>
+
+        <!-- Subtype of PDE -->
+        <xsd:attribute name="subType" type="xsd:token" use="optional"
+          default="planeStrain"/>
+        <xsd:attribute name="smoothing" use="optional" default="byArea">
+          <xsd:simpleType>
+            <xsd:restriction base="xsd:token">
+              <xsd:enumeration value="byStrain"/>
+              <xsd:enumeration value="byArea"/>
+            </xsd:restriction>
+          </xsd:simpleType>
+        </xsd:attribute>
+        <xsd:attribute name="size" use="optional" default="1.0"/>
+        <xsd:attribute name="exponent" type="xsd:token" default="-1.0"/>
+
+
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+  <!-- ******************************************************************* -->
+  <!--   Definition of strain stiffening nonlienarity -->
+  <!-- ******************************************************************* -->
+
+  <!-- Definition of strain stiffening nonlinearity type -->
+  <xsd:complexType name="DT_SmoothNonLinStrain">
+    <xsd:complexContent>
+      <xsd:extension base="DT_NonLinBasic">
+        <xsd:attribute name="scalingFactor" type="xsd:double" default="1.0" use="optional">
+          <xsd:annotation>
+            <xsd:documentation>Defines a scaling factor (double) that can be used to linearly scale the non-linear strain stiffening.</xsd:documentation>
+          </xsd:annotation>
+        </xsd:attribute> 
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+
+ <!-- ******************************************************************* -->
+  <!--   Definition of the smoothPDE unknown types -->
+  <!-- ******************************************************************* -->
+  <xsd:simpleType name="DT_SmoothUnknownType">
+    <xsd:restriction base="xsd:token">
+      <xsd:enumeration value="smoothDisplacement"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <!-- ******************************************************************* -->
+  <!--   Definition of enumeration type describing the degrees of freedom  -->
+  <!-- ******************************************************************* -->
+
+  <xsd:simpleType name="DT_SmoothDOF">
+    <xsd:restriction base="xsd:token">
+     <xsd:enumeration value="x"/>
+      <xsd:enumeration value="y"/>
+      <xsd:enumeration value="z"/>
+      <xsd:enumeration value="tx"/>
+      <xsd:enumeration value="ty"/>
+      <xsd:enumeration value="tz"/>
+      <xsd:enumeration value="r"/>
+      <xsd:enumeration value="phi"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+
+  <!-- ******************************************************************* -->
+  <!--   Definition of the boundary condition types for smooth -->
+  <!-- ******************************************************************* -->
+
+  <!-- Element type for homogeneous Dirichlet boundary conditions -->
+  <!-- We derive it by extending the base type -->
+  <xsd:complexType name="DT_SmoothHD">
+    <xsd:complexContent>
+      <xsd:extension base="DT_BCBasic">
+        <xsd:attribute name="name" type="xsd:token" use="required"/>
+        <xsd:attribute name="dof" type="DT_SmoothDOF" use="required"/>
+        <xsd:attribute name="quantity" default="smoothDisplacement"
+          type="DT_SmoothUnknownType"/>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+  <!-- Element type for inhomogeneous Dirichlet boundary conditions -->
+  <!-- We derive it by extending the homogeneous case -->
+  <xsd:complexType name="DT_SmoothID">
+    <xsd:complexContent>
+      <xsd:extension base="DT_SmoothHD">
+        <xsd:attribute name="value" type="xsd:token" use="required"/>
+        <xsd:attribute name="phase" type="xsd:token" use="optional"
+          default="0.0"/>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+  <!-- Element type for inhomogeneous Dirichlet from file -->
+  <!-- boundary conditions. We derive it by extending the homogeneous case -->
+  <xsd:complexType name="DT_SmoothIdFile">
+    <xsd:complexContent>
+      <xsd:extension base="DT_SmoothHD">
+        <xsd:attribute name="inputId" type="xsd:token" default="default"/>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+  <!-- Element type for specifying inhomogeneous neumann conditions -->
+  <!-- Identical to that of inhomogeneous Dirichlet case -->
+  <xsd:complexType name="DT_SmoothIN">
+    <xsd:complexContent>
+      <xsd:extension base="DT_SmoothID"/>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+  <!-- Element type for specifying loads -->
+  <!-- Identical to that of inhomogeneous Dirichlet case -->
+  <xsd:complexType name="DT_SmoothLoad">
+    <xsd:complexContent>
+      <xsd:extension base="DT_SmoothID"/>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+  <!-- Element type for pressure loads -->
+  <!-- We derive it by extending the base type -->
+  <xsd:complexType name="DT_SmoothPressure">
+    <xsd:complexContent>
+      <xsd:extension base="DT_BCBasic">
+        <xsd:attribute name="name" type="xsd:token" use="required"/>
+        <xsd:attribute name="value" type="xsd:double" use="required"/>
+      </xsd:extension>
+    </xsd:complexContent>
+  </xsd:complexType>
+
+
+  <!-- ******************************************************************* -->
+  <!--   Definition of syntax for specifying output quantities of CFS -->
+  <!-- ******************************************************************* -->
+
+  <!-- Definition of nodal result types of smooth PDE -->
+  <xsd:simpleType name="DT_SmoothNodeResult">
+    <xsd:restriction base="xsd:token">
+      <xsd:enumeration value="smoothDisplacement"/>
+      <xsd:enumeration value="smoothVelocity"/>
+      <!-- <xsd:enumeration value="smoothAcceleration"/> -->
+      <xsd:enumeration value="smoothZeroStress"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <!-- Definition of element result types of smooth PDE -->
+  <xsd:simpleType name="DT_SmoothElemResult">
+    <xsd:restriction base="xsd:token">
+      <xsd:enumeration value="smoothDeformEnergyDensity"/>
+      <xsd:enumeration value="smoothStrain"/>
+      <xsd:enumeration value="smoothStress"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <!-- Definition of surface element result types of smooth PDE -->
+  <xsd:simpleType name="DT_SmoothSurfElemResult">
+    <xsd:restriction base="xsd:token">
+      <xsd:enumeration value="smoothContactForceDensity"/> 
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <!-- Definition of region result types of smooth PDE -->
+  <xsd:simpleType name="DT_SmoothRegionResult">
+    <xsd:restriction base="xsd:token">
+      <xsd:enumeration value="smoothDeformEnergy"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <!-- Definition of surface region result types of smooth PDE -->
+  <xsd:simpleType name="DT_SmoothSurfRegionResult">
+    <xsd:restriction base="xsd:token">
+      <xsd:enumeration value="smoothContactForce"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+ <!-- Global type for specifying desired electrostatic output quantities -->
+  <xsd:complexType name="DT_SmoothStoreResults">
+    <xsd:sequence>
+      <xsd:choice maxOccurs="unbounded">
+
+        <!-- Nodal result definition -->
+        <xsd:element name="nodeResult" minOccurs="0"
+          maxOccurs="unbounded">
+          <xsd:complexType>
+            <xsd:complexContent>
+              <xsd:extension base="DT_NodeResult">
+                <xsd:attribute name="type" type="DT_SmoothNodeResult"
+                  use="required"/>
+              </xsd:extension>
+            </xsd:complexContent>
+          </xsd:complexType>
+        </xsd:element>
+        
+        <!-- Element result definition -->
+        <xsd:element name="elemResult" minOccurs="0"
+          maxOccurs="unbounded">
+          <xsd:complexType>
+            <xsd:complexContent>
+              <xsd:extension base="DT_ElemResult">
+                <xsd:attribute name="type" type="DT_SmoothElemResult"
+                  use="required"/>
+              </xsd:extension>
+            </xsd:complexContent>
+          </xsd:complexType>
+        </xsd:element>
+
+        <!-- Surface element result definition -->
+        <xsd:element name="surfElemResult" minOccurs="0" maxOccurs="unbounded">
+          <xsd:complexType>
+            <xsd:complexContent>
+              <xsd:extension base="DT_SurfElemResult">
+                <xsd:attribute name="type" type="DT_SmoothSurfElemResult" use="required"/>
+              </xsd:extension>
+            </xsd:complexContent>
+          </xsd:complexType>
+        </xsd:element>
+
+        <!-- Surface region result definition -->
+        <xsd:element name="surfRegionResult" minOccurs="0" maxOccurs="unbounded">
+          <xsd:complexType>
+            <xsd:complexContent>
+              <xsd:extension base="DT_SurfRegionResult">
+                <xsd:attribute name="type" type="DT_SmoothSurfRegionResult" use="required"/>
+              </xsd:extension>
+            </xsd:complexContent>
+          </xsd:complexType>
+        </xsd:element>
+
+        <!-- Region result definition -->
+        <xsd:element name="regionResult" minOccurs="0" maxOccurs="unbounded">
+          <xsd:complexType>
+            <xsd:complexContent>
+              <xsd:extension base="DT_RegionResult">
+                <xsd:attribute name="type" type="DT_SmoothRegionResult" use="required"/>
+              </xsd:extension>
+            </xsd:complexContent>
+          </xsd:complexType>
+        </xsd:element>
+
+      </xsd:choice>
+    </xsd:sequence>
+  </xsd:complexType>
+
+  <!-- ********************************************************************
+  Data type for specification of a non-conforming interface
+  ********************************************************************
+  This defines only the geometrical part of the interface.
+  Formulation specific options (e.g. Mortar/Nitsche) are defined in
+  CFS_PDEbasic.xsd (DT_NcInterfaceList). -->
+  <xsd:complexType name="DT_SmoothContactIF">
+    <xsd:attribute name="Surface1" type="xsd:token" use="required">
+      <xsd:annotation>
+        <xsd:documentation xml:lang="en">
+          First surface used for the offset contact problem.
+        </xsd:documentation>
+      </xsd:annotation>
+    </xsd:attribute>   
+    <xsd:attribute name="Surface2" type="xsd:token" use="required">
+      <xsd:annotation>
+        <xsd:documentation xml:lang="en">
+          Second surface used for the offset contact problem.
+        </xsd:documentation>
+      </xsd:annotation>
+    </xsd:attribute>
+    <xsd:attribute name="Volume" type="xsd:token" use="required">
+      <xsd:annotation>
+        <xsd:documentation xml:lang="en">
+          Volume in between the two surfaces.
+        </xsd:documentation>
+      </xsd:annotation>
+    </xsd:attribute>
+    <xsd:attribute name="contactLaw" type="xsd:token" use="required">
+      <xsd:annotation>
+        <xsd:documentation xml:lang="en">
+          Analytical description of the contact law. Use "u" as a variable for the normal distance between the contact surfaces.
+        </xsd:documentation>
+      </xsd:annotation>
+    </xsd:attribute>
+    <xsd:attribute name="useSurfaceMidpoints" type="xsd:boolean" use="optional" default="true">
+      <xsd:annotation>
+        <xsd:documentation xml:lang="en">
+          Flag if either the midpoints of the target surface or the nodes themselves should be used for the contact.
+        </xsd:documentation>
+      </xsd:annotation>
+    </xsd:attribute>
+  </xsd:complexType>
+
+
+</xsd:schema>

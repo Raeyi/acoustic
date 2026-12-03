@@ -1,0 +1,96 @@
+{
+  "calibration_density_C_per_m2": 0.00025984480504799242,
+  "calibration_electrode_area_m2": 3.8484510006474966e-07,
+  "calibration_total_C": 1e-10,
+  "charge_extraction": "Y=jw*Qcal\/Vcal; Qsc=-(front blocked pressure\/reference pressure)*TX horizontal displaced volume\/Vtx; short\/open flux histories are diagnostics",
+  "current_convention": "I = Y*V + Isc*p, current into top; Vtop minus bottom, exp(+j omega t)",
+  "frequency_count": 41,
+  "front_pressure_per_reference_pressure": 1,
+  "native_runs": {
+    "charge": {
+      "arguments": [
+        "-t",
+        "1",
+        "-p",
+        "charge.xml",
+        "charge"
+      ],
+      "budget_bytes": 34359738368,
+      "cpu_seconds": 7.625,
+      "executable": "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\opencfs\\CFS-2026W-Windows\\bin\\cfs.exe",
+      "exit_code": 0,
+      "measurement_scope": "direct native openCFS process; excludes C++ export, mesh and postprocessing",
+      "peak_commit_bytes": 134840320,
+      "peak_rss_bytes": 107704320,
+      "requested_threads": 1,
+      "wall_seconds": 7.6954539000000004
+    },
+    "rx_open": {
+      "arguments": [
+        "-t",
+        "1",
+        "-p",
+        "rx_open.xml",
+        "rx_open"
+      ],
+      "budget_bytes": 34359738368,
+      "cpu_seconds": 7.625,
+      "executable": "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\opencfs\\CFS-2026W-Windows\\bin\\cfs.exe",
+      "exit_code": 0,
+      "measurement_scope": "direct native openCFS process; excludes C++ export, mesh and postprocessing",
+      "peak_commit_bytes": 134610944,
+      "peak_rss_bytes": 107163648,
+      "requested_threads": 1,
+      "wall_seconds": 7.7505552
+    },
+    "rx_short": {
+      "arguments": [
+        "-t",
+        "1",
+        "-p",
+        "rx_short.xml",
+        "rx_short"
+      ],
+      "budget_bytes": 34359738368,
+      "cpu_seconds": 7.375,
+      "executable": "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\opencfs\\CFS-2026W-Windows\\bin\\cfs.exe",
+      "exit_code": 0,
+      "measurement_scope": "direct native openCFS process; excludes C++ export, mesh and postprocessing",
+      "peak_commit_bytes": 134856704,
+      "peak_rss_bytes": 107122688,
+      "requested_threads": 1,
+      "wall_seconds": 7.4373028000000003
+    },
+    "tx": {
+      "arguments": [
+        "-t",
+        "1",
+        "-p",
+        "tx.xml",
+        "tx"
+      ],
+      "budget_bytes": 34359738368,
+      "cpu_seconds": 7.515625,
+      "executable": "C:\\Users\\DELL\\Documents\\ChatGPT\\Multi-PEEC\\output\\Acoustic-SDK-20261126-r2\\runtime\\opencfs\\CFS-2026W-Windows\\bin\\cfs.exe",
+      "exit_code": 0,
+      "measurement_scope": "direct native openCFS process; excludes C++ export, mesh and postprocessing",
+      "peak_commit_bytes": 134594560,
+      "peak_rss_bytes": 106536960,
+      "requested_threads": 1,
+      "wall_seconds": 7.5717277000000003
+    }
+  },
+  "open_circuit_consistency": {
+    "max_open_discrepancy_V_per_Pa": 2.9921576777871646e-07,
+    "max_open_magnitude_V_per_Pa": 0.013697483874887062,
+    "passed": true,
+    "relative_limit": 0.0050000000000000001,
+    "relative_open_discrepancy": 2.1844578939588899e-05,
+    "rule": "max complex absolute difference divided by maximum independent open-FEM magnitude across the sweep",
+    "short_surface_charge_error_over_peak_virtual_work_charge": 0.0032955379290028667
+  },
+  "pressure_definition": "applied_front_pressure",
+  "schema": "multipeec-mems-coupled-field-v1",
+  "status": "completed"
+}
+

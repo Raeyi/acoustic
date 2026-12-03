@@ -1,0 +1,43 @@
+{
+  "scope": "Analytic synthetic C++ identification/propagation regression; ngspice-47 actual replay. Complements separate physical openCFS example.",
+  "cases": [
+    {
+      "length": 0.00044578125,
+      "carrier": 32000000.0,
+      "vmin": 3600.0,
+      "vmax": 5400.0,
+      "rs": 31,
+      "rl": 82,
+      "step": 36000,
+      "spatial_probe_count": 31,
+      "input_grid_points": 25,
+      "all_loaded_benches_checked": 11,
+      "spatial_group_delay_s": 9.906249737575407e-08,
+      "true_group_delay_s": 9.906249999999999e-08,
+      "slope_bounds_Hz": [
+        31964000,
+        32036000
+      ],
+      "max_relative_difference_loaded_voltage_from_two_ngspice_Y_drives_vs_loaded_ngspice": 1.7864332166996434e-14
+    },
+    {
+      "length": 0.00016510416666666667,
+      "carrier": 144000000.0,
+      "vmin": 6000.0,
+      "vmax": 9000.0,
+      "rs": 103,
+      "rl": 24,
+      "step": 550000,
+      "spatial_probe_count": 43,
+      "input_grid_points": 25,
+      "all_loaded_benches_checked": 11,
+      "spatial_group_delay_s": 2.201388830572052e-08,
+      "true_group_delay_s": 2.2013888888888887e-08,
+      "slope_bounds_Hz": [
+        143450000,
+        144550000
+      ],
+      "max_relative_difference_loaded_voltage_from_two_ngspice_Y_drives_vs_loaded_ngspice": 3.8491994117960734e-15
+    }
+  ]
+}

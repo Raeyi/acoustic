@@ -1,0 +1,32 @@
+{
+  "method": "For each of the six original Release objects, replace only the original path bytes in its C13 .debug$S S_OBJNAME record with an equal-length relative object-ID label; preserve record size, every other object byte and all other sections. Re-archive those objects by basename with MSVC 14.44 lib.exe, keeping original order. No executable rebuilt or replaced.",
+  "nondebug_sections_and_relocations_matching_original_by_object": {
+    "conformal_mesh.obj": 1300,
+    "identify.obj": 2490,
+    "field.obj": 3124,
+    "case.obj": 1453,
+    "circuit.obj": 1089,
+    "mesh.obj": 927
+  },
+  "coff_first_linker_table_symbols_and_defining_members_unchanged": 1429,
+  "coff_second_linker_table_symbols_and_defining_members_unchanged": 1429,
+  "original_library_sha256": "4b4505ef5c33a34c4e0e52c7a08732dff8f1af4c818cfb114e97f0e45d002031",
+  "packaged_library_sha256": "55cc1c55232451dc0b85226d079fd62d79b0c1bbd97c041155128af7b7427371",
+  "object_sha256": {
+    "conformal_mesh.obj": "cd1b5f563625f2e1dd70652054c5712c069dc414e8d88c0d44b2961746e4ae39",
+    "identify.obj": "f1794aa11c4007520d9e70be1df6d783cd4f3a1f71f0f387e0088effa7648d1c",
+    "field.obj": "bf7140a332c44a43bac631901ed8464d7ac96bde2a0076f6d98e090224339fa4",
+    "case.obj": "12a9fbbc725798b8f57fc22757f70c64c76cc0595df8d1f0f130bcc5aab5bb00",
+    "circuit.obj": "7418ea13a57194dd3ad46c5c278640935d1240d2bb982f97d1f0d103a57acf10",
+    "mesh.obj": "dc65744f440cc37d375bb755915c12fa9fd44635e24e01b94e353cb0dd21d625"
+  },
+  "private_path_scan": "No local user home path in ASCII or UTF-16LE. MSVC CodeView S_OBJNAME uses only relative object-ID labels; archive members use basenames.",
+  "consumer_test": {
+    "source": "source/consumer",
+    "configuration": "x64 Release",
+    "linked_to": "lib/multipeec_saw.lib",
+    "mesh": "examples/dual-idt/layout.msh",
+    "exit_code": 0,
+    "stdout": "fingers=8 x_min_m=0 x_max_m=0.00048"
+  }
+}
