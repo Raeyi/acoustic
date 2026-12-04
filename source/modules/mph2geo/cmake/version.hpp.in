@@ -1,0 +1,10 @@
+#pragma once
+
+#include <string_view>
+
+namespace gds2geo {
+
+inline constexpr std::string_view version = "@PROJECT_VERSION@";
+
+}  // namespace gds2geo
+

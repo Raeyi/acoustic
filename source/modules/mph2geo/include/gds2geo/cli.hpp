@@ -1,0 +1,9 @@
+#pragma once
+
+#include <iosfwd>
+
+namespace gds2geo {
+
+[[nodiscard]] int run_cli(int argc, char* argv[], std::ostream& output, std::ostream& error);
+
+}  // namespace gds2geo

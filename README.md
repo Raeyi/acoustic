@@ -34,6 +34,14 @@ Windows x64 · C++17 · 压电声场、接收端口与 SPICE 电路联仿
 
 器件网表位于 03-fit/circuit/device.sp。同目录下 impedance.sp、receive_short.sp、receive_open.sp、receive_loaded.sp 四份激励可独立回放；保存 .include 所用的相对目录。压力输入 1 V 表示 1 Pa；其归一化基准来自 simulation.json。03-fit/validation/comparison.csv 包含场、独立 ngspice 和解析电路的复数曲线。
 
+## COMSOL 模型转换 mph2geo
+
+`bin/mph2geo.exe` 是 SDK 随带的 COMSOL `.mph` 转 Gmsh GEO 工具，从已保存的三维 COMSOL 模型读取几何与域材料，生成可用 Gmsh 打开的 GEO，以及与共享材料库配套的实体映射。单文件 EXE 内嵌 Python、MPh、JPype、NumPy 和 Gmsh 4.11.1，目标机无需安装 Python 或网格工具；运行前需本机装有可从该模型导出 STEP 的 COMSOL。
+
+    .\bin\mph2geo.exe --mph "D:\models\demo.mph" --materials-library "D:\data\materials.json" --output-geo "D:\out\demo.geo" --output-mapping "D:\out\demo_mapping.json"
+
+四个参数均必填。输出 `.geo` 保存实体的形状、尺寸与位置，可单独用 Gmsh 划网格；`_mapping.json` 用实体 ID 关联材料库。退出码、传参与 Qt 接入详见 [source/modules/mph2geo/README.md](source/modules/mph2geo/README.md)。源码在 `source/modules/mph2geo/`，默认不参与 SDK 构建，传 `-DMULTIPEEC_MPH2GEO_BUILD=ON` 使其加入构建（需 MinGW-w64 与 RC）。内嵌运行时的第三方许可位于 `notices/mph2geo-runtime/`。
+
 ## 集成与验证
 
 - [开发与数据接口](docs/developer-guide.md)、[界面接入](docs/ui-integration.md)、[编译说明](docs/BUILD.zh-CN.md)、[薄膜声路公式及网表](docs/mems-circuit.md)。
